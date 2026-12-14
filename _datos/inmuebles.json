@@ -265,7 +265,7 @@
   "ref": "ROGERDEFLOR//26",
   "tipo": "Piso",
   "residencial": true,
-  "precio": 360000,
+  "precio": 339000,
   "m2_construidos": 60,
   "m2_utiles": 55,
   "parcela": null,
@@ -608,7 +608,7 @@
   "ref": "PASSATGED'OLIVERAS//",
   "tipo": "Solar urbano",
   "residencial": false,
-  "precio": 300000,
+  "precio": 390000,
   "m2_construidos": 162,
   "m2_utiles": null,
   "parcela": null,
@@ -928,89 +928,6 @@
   "num_fotos": 11
  },
  {
-  "id": "401817",
-  "slug": "piso-calle-enric-morera-401817",
-  "ref": "ENRICMORERA//26",
-  "tipo": "Piso",
-  "residencial": true,
-  "precio": 370000,
-  "m2_construidos": 103,
-  "m2_utiles": 88,
-  "parcela": null,
-  "habitaciones": 4,
-  "banos": 2,
-  "planta": "1ª",
-  "estado": "Bueno",
-  "ciudad": "El Prat de Llobregat",
-  "barrio": "Eixample",
-  "calle": "Calle Enric Morera",
-  "zona": "Eixample · El Prat de Llobregat",
-  "mapa_q": "Calle Enric Morera, El Prat de Llobregat",
-  "titulo": "Piso en Calle Enric Morera",
-  "h1": [
-   "Piso",
-   "en Eixample"
-  ],
-  "entradilla": "Estrada & Asociados presenta esta amplia vivienda situada en la calle Enric Morera, en el barrio del Eixample de El Prat de Llobregat.",
-  "parrafos": [
-   "Estrada & Asociados presenta esta amplia vivienda situada en la calle Enric Morera, en el barrio del Eixample de El Prat de Llobregat.",
-   "Con 103 m² construidos y 88 m² útiles, el piso se distribuye en 4 habitaciones y 2 baños, lo que lo convierte en una opción ideal para familias que necesitan espacio.",
-   "Se encuentra en una primera planta de un edificio con ascensor. Es una vivienda exterior, en buen estado de conservación y con balcón.",
-   "Su ubicación permite tener a mano comercios, colegios, servicios y transporte público.",
-   "Contacta con Estrada & Asociados para más información o concertar una visita."
-  ],
-  "destacados": [
-   [
-    "cama",
-    "4 habitaciones",
-    ""
-   ],
-   [
-    "bano",
-    "2 baños",
-    ""
-   ],
-   [
-    "m2",
-    "103 m²",
-    "Construidos"
-   ],
-   [
-    "planta",
-    "Planta 1ª",
-    ""
-   ],
-   [
-    "planta",
-    "Ascensor",
-    ""
-   ],
-   [
-    "balcon",
-    "Balcón",
-    ""
-   ],
-   [
-    "sol",
-    "Exterior",
-    ""
-   ]
-  ],
-  "zona_puntos": [
-   [
-    "tienda",
-    "Comercios",
-    "En la zona"
-   ],
-   [
-    "ok",
-    "Colegios",
-    "En la zona"
-   ]
-  ],
-  "num_fotos": 16
- },
- {
   "id": "401816",
   "slug": "atico-calle-pedraforca-401816",
   "ref": "PEDRAFORCA//26",
@@ -1109,7 +1026,7 @@
   "ref": "MIñO//26",
   "tipo": "Piso",
   "residencial": true,
-  "precio": 239000,
+  "precio": 228000,
   "m2_construidos": 77,
   "m2_utiles": 52,
   "parcela": null,

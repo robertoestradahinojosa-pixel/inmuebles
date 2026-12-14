@@ -4,6 +4,7 @@ Uso:  python3 _datos/build.py   (desde la raíz del repositorio)
 """
 import json, os, html, urllib.parse
 
+SITE = "https://robertoestradahinojosa-pixel.github.io/inmuebles/"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AG = {
     "nombre": "Estrada & Asociados",
@@ -86,8 +87,8 @@ def head(title, desc, base, og_img=""):
 
 def top(base):
     return f"""<header class="top"><div class="wrap">
-<a class="brand" href="{base}index.html"><img src="{base}assets/logo-icono.png" alt="" width="34" height="42"><span><b>ESTRADA Y ASOCIADOS</b><small>Inmobiliarios desde 1996</small></span></a>
-<nav><a class="btn line hide-s" href="{base}index.html">Inmuebles en venta</a><a class="btn gold" href="tel:{AG['tel_raw']}">Llamar</a></nav>
+<a class="brand" href="{base or './'}"><img src="{base}assets/logo-icono.png" alt="" width="34" height="42"><span><b>ESTRADA Y ASOCIADOS</b><small>Inmobiliarios desde 1996</small></span></a>
+<nav><a class="btn line hide-s" href="{base}">Inmuebles en venta</a><a class="btn gold" href="tel:{AG['tel_raw']}">Llamar</a></nav>
 </div></header>"""
 
 
@@ -105,88 +106,63 @@ AICAT 1850 · API A10113 · <a href="{AG['web']}">estradayasociados.com</a></p>
 def portada(items):
     cards = ""
     for d in items:
-        cards += f"""<a class="card" href="{d['slug']}/index.html">
-<div class="ph" style="background-image:url('{d['slug']}/fotos/01.jpg')" role="img" aria-label="{e(d['titulo'])}"></div>
-<div class="bd"><div class="pr">{eur(d['precio'])}</div><h3>{e(d['titulo'])}</h3>
-<div class="mt">{e(d['zona'])}<br>{d['habitaciones']} hab. · {d['banos']} baños · {d['m2_construidos']} m²</div>
-<div class="go">Ver vivienda →</div></div></a>"""
+        ph = f'<img src="{d["slug"]}/mini.jpg" alt="" loading="lazy">' if d["num_fotos"] else f'<img class="nofoto" src="assets/logo-icono.png" alt="">'
+        bits = []
+        if d["habitaciones"]: bits.append(f'{d["habitaciones"]} hab.')
+        if d["banos"]: bits.append(f'{d["banos"]} baño' + ("s" if d["banos"] > 1 else ""))
+        bits.append(f'{d["m2_construidos"]} m²')
+        cards += f"""<a class="card" data-t="{'v' if d['residencial'] else 'o'}" href="{d['slug']}/">
+<div class="ph">{ph}<span class="tag">{e(d['tipo'])}</span></div>
+<div class="bd"><div class="pr">{eur(d['precio'])}</div><h3>{e(d['zona'])}</h3>
+<div class="mt">{' · '.join(bits)}</div></div></a>"""
+    nv = sum(1 for d in items if d["residencial"])
     return head("Inmuebles en venta · Estrada y Asociados",
-                "Viviendas en venta de Estrada & Asociados en L'Hospitalet de Llobregat y Barcelona, con calculadora de hipoteca y simulador de compra.", "",
+                "Viviendas, locales y edificios en venta de Estrada y Asociados en L'Hospitalet de Llobregat, Barcelona y la costa, con calculadora de hipoteca y simulador de compra.", "",
                 ) + top("") + f"""
 <div class="hero"><div class="wrap"><div class="tagline">Estrada y Asociados · desde 1996</div>
 <h1>Inmuebles<br><span class="box">en venta</span></h1>
-<p>Fotos, zona, hipoteca y simulador en cada vivienda.</p></div></div>
-<main class="wrap"><div class="grid">{cards}</div>{resenas()}</main>
-{footer()}</body></html>"""
+<p>Fotos, zona, hipoteca y simulador en cada inmueble.</p></div></div>
+<main class="wrap">
+<div class="filtros"><button class="on" data-f="">Todos · {len(items)}</button><button data-f="v">Viviendas · {nv}</button><button data-f="o">Locales y otros · {len(items)-nv}</button></div>
+<div class="grid">{cards}</div>{resenas()}</main>
+{footer()}
+<script>document.querySelectorAll('.filtros button').forEach(function(b){{b.onclick=function(){{document.querySelectorAll('.filtros button').forEach(function(x){{x.classList.toggle('on',x===b)}});var f=b.getAttribute('data-f');document.querySelectorAll('.card').forEach(function(c){{c.style.display=(!f||c.getAttribute('data-t')===f)?'':'none'}})}}}});</script>
+</body></html>"""
 
 
 def ficha(d):
     base = "../"
-    fotos = [f"fotos/{i:02d}.jpg" for i in range(1, d["num_fotos"] + 1)]
+    n = d["num_fotos"]
+    fotos = [f"fotos/{i:02d}.jpg" for i in range(1, n + 1)]
+    ng = 5 if n >= 5 else (3 if n >= 3 else min(n, 1))
     gal = ""
-    for i in range(min(5, len(fotos))):
-        more = f'<span class="more">Ver las {len(fotos)} fotos</span>' if i == 4 else ""
+    for i in range(ng):
+        more = f'<span class="more">Ver las {n} fotos</span>' if (i == ng - 1 and n > 1) else ""
         gal += f'<button type="button" data-foto="{i}" style="background-image:url(\'{fotos[i]}\')" aria-label="Abrir foto {i+1}">{more}</button>'
-    tiles = "".join(f'<div class="tile">{ic(i)}<b>{e(a)}</b><span>{e(t)}</span></div>' for i, a, t in d["destacados"])
-    strip = "".join(f'<button type="button" data-foto="{i}" style="background-image:url(\'{fotos[i]}\')" aria-label="Abrir foto {i+1}"></button>' for i in range(5, len(fotos)))
+    galhtml = f'<div class="gal g{ng}">{gal}</div>' if ng else ""
+    tiles = "".join(f'<div class="tile">{ic(i)}<b>{e(a)}</b>' + (f'<span>{e(t)}</span>' if t else '') + '</div>' for i, a, t in d["destacados"])
+    strip = "".join(f'<button type="button" data-foto="{i}" style="background-image:url(\'{fotos[i]}\')" aria-label="Abrir foto {i+1}"></button>' for i in range(ng, n))
+    striphtml = f'<div class="strip" aria-label="Más fotos">{strip}</div>' if n - ng >= 3 else ""
     paras = "".join(f"<p>{e(x)}</p>" for x in d["parrafos"])
     zp = "".join(f'<div class="tile z">{ic(i)}<b>{e(a)}</b><span>{e(t)}</span></div>' for i, a, t in d["zona_puntos"])
-    mapa = "https://maps.google.com/maps?q=" + urllib.parse.quote(d["mapa_q"]) + "&z=16&output=embed"
+    zphtml = f'<div class="tiles">{zp}</div>' if zp else ""
+    mapa = "https://maps.google.com/maps?q=" + urllib.parse.quote(d["mapa_q"]) + "&z=15&output=embed"
     data = json.dumps({"ref": d["ref"], "titulo": d["titulo"], "precio": d["precio"], "fotos": fotos, "email": AG["email"]}, ensure_ascii=False)
-    h1 = f'{e(d["titulo_h1"][0])}<br><span class="box">{e(d["titulo_h1"][1])}</span>'
-    return head(f"{d['titulo']} · {eur(d['precio'])} · Estrada y Asociados", d["entradilla"], base, "fotos/01.jpg") + top(base) + f"""
-<div class="fhead"><div class="wrap">
-<div class="crumb"><a href="{base}index.html">Inmuebles en venta</a> › Ref. {e(d['ref'])}</div>
-<h1>{h1}</h1><div class="sub">{e(d['zona'])}</div>
-<div class="facts"><div class="price">{eur(d['precio'])}</div>
-<div class="fact">{ic('cama')}<b>{d['habitaciones']}</b><span>Hab.</span></div>
-<div class="fact">{ic('bano')}<b>{d['banos']}</b><span>Baños</span></div>
-<div class="fact">{ic('m2')}<b>{d['m2_construidos']}</b><span>m²</span></div>
-<div class="fact">{ic('planta')}<b>{e(d['planta'])}</b><span>Planta</span></div></div>
-</div></div>
-<div class="gal">{gal}</div>
-<nav class="jump"><div class="wrap"><a href="#vivienda">Vivienda</a><a href="#zona">Zona</a><a href="#hipoteca">Hipoteca</a><a href="#simulador">Vendo y compro</a><a href="#resenas">Reseñas</a><a href="#visita">Visita</a></div></nav>
-
-<div class="wrap"><div class="cols one"><main>
-
-<section id="vivienda"><h2>La <span class="box">vivienda</span></h2>
-<p class="lead">{e(d['entradilla'])}</p>
-<div class="tiles">{tiles}</div>
-<details class="more-txt"><summary>Leer la descripción completa</summary>{paras}
-<p class="ref">Ref. {e(d['ref'])} · {d['m2_utiles']} m² útiles · {eur(d['precio']/d['m2_construidos'])}/m² · {e(d['estado'])}</p></details>
-</section>
-</main></div></div>
-
-<div class="strip" aria-label="Más fotos">{strip}</div>
-
-<div class="wrap"><div class="cols"><main>
-
-<section id="zona"><h2>La <span class="box">zona</span></h2>
-<div class="tiles">{zp}</div>
-<iframe class="map" loading="lazy" title="Mapa de la zona" src="{e(mapa)}"></iframe></section>
-
-<section id="hipoteca" class="calc"><h2>Tu <span class="box">hipoteca</span></h2>
-<div class="cg"><div>
-<div class="fld"><label for="h_precio">Precio (€)</label><input id="h_precio" type="number" inputmode="numeric" step="1000" min="0"></div>
-<div class="fld"><label for="h_pct">Financiación <output id="h_pct_o"></output></label><input id="h_pct" type="range" min="50" max="100" step="5" value="80"></div>
-<div class="fld"><label for="h_anos">Plazo <output id="h_anos_o"></output></label><input id="h_anos" type="range" min="10" max="35" step="1" value="30"></div>
-<details class="adv"><summary>Ajustar interés y gastos</summary>
-<div class="fld"><label for="h_tin">Interés anual (%)</label><input id="h_tin" type="number" inputmode="decimal" step="0.05" min="0" value="2.75"></div>
-<div class="fld"><label for="h_otros">Notaría, registro, gestoría, tasación (€)</label><input id="h_otros" type="number" inputmode="numeric" step="100" min="0" value="2500"></div>
-<label class="chk"><input id="h_red" type="checkbox"><span>ITP reducido del 5 % (jóvenes hasta 35 años, familias numerosas y otros colectivos, con límite de renta)</span></label>
-</details>
-</div><div class="res">
-<div class="cap">Cuota al mes</div><div class="big" id="h_cuota"></div>
-<div class="cap2">Ahorro que necesitas <b id="h_total"></b></div>
-<div class="barra"><i id="hb_e" class="c1"></i><i id="hb_i" class="c2"></i><i id="hb_o" class="c3"></i></div>
-<ul class="leg"><li><i class="c1"></i>Entrada <b id="h_entrada"></b></li><li><i class="c2"></i><span id="h_itp_l">ITP</span> <b id="h_itp"></b></li><li><i class="c3"></i>Gastos <b id="h_otros_r"></b></li></ul>
-<div class="rows"><div><span>Hipoteca</span><b id="h_prestamo"></b></div>
-<div><span>Ingresos netos orientativos</span><b id="h_ing"></b></div></div>
-<span id="h_int" hidden></span>
-</div></div>
-<p class="note">Cálculo orientativo. Te buscamos la hipoteca real sin coste.</p></section>
-
-<section id="simulador" class="calc"><h2>Vendo y <span class="box">compro este</span></h2>
+    h1 = f'{e(d["h1"][0])}<br><span class="box">{e(d["h1"][1])}</span>'
+    res = d["residencial"]
+    facts = ""
+    if d["habitaciones"]: facts += f'<div class="fact">{ic("cama")}<b>{d["habitaciones"]}</b><span>Hab.</span></div>'
+    if d["banos"]: facts += f'<div class="fact">{ic("bano")}<b>{d["banos"]}</b><span>Baños</span></div>'
+    facts += f'<div class="fact">{ic("m2")}<b>{d["m2_construidos"]}</b><span>m²</span></div>'
+    if d["planta"]: facts += f'<div class="fact">{ic("planta")}<b>{e(d["planta"])}</b><span>Planta</span></div>'
+    extra = [f'Ref. {e(d["ref"])}']
+    if d["m2_utiles"]: extra.append(f'{d["m2_utiles"]} m² útiles')
+    extra.append(f'{eur(d["precio"]/d["m2_construidos"])}/m²')
+    if d["estado"]: extra.append("Estado: " + e(d["estado"].lower()))
+    red = ('<label class="chk"><input id="h_red" type="checkbox"><span>ITP reducido del 5 % (jóvenes hasta 35 años, familias numerosas y otros colectivos, con límite de renta)</span></label>'
+           if res else '<input id="h_red" type="checkbox" hidden>')
+    nota_h = "Cálculo orientativo. Te buscamos la hipoteca real sin coste." if res else "Cálculo orientativo con ITP. Según la operación, este inmueble puede tributar por IVA en lugar de ITP; te lo confirmamos."
+    sim = f"""<section id="simulador" class="calc"><h2>Vendo y <span class="box">compro este</span></h2>
 <div class="cg"><div>
 <div class="fld"><label for="v_venta">Vendo mi piso por (€)</label><input id="v_venta" type="number" inputmode="numeric" step="1000" min="0" value="220000"></div>
 <div class="fld"><label for="v_hip">Hipoteca que me queda (€)</label><input id="v_hip" type="number" inputmode="numeric" step="1000" min="0" value="40000"></div>
@@ -209,7 +185,56 @@ def ficha(d):
 <div class="verdict" id="v_ver"></div>
 <span hidden><i id="v_hip_r"></i><i id="v_honor"></i><i id="v_pl_r"></i><i id="v_itp"></i><i id="v_disp"></i></span>
 </div></div>
-<p class="note">Orientativo. No incluye el IRPF de la venta, que puede quedar exento si reinviertes en vivienda habitual.</p></section>
+<p class="note">Orientativo. No incluye el IRPF de la venta, que puede quedar exento si reinviertes en vivienda habitual.</p></section>""" if res else ""
+    jump_sim = '<a href="#simulador">Vendo y compro</a>' if res else ""
+    return head(f"{d['titulo']} · {eur(d['precio'])} · Estrada y Asociados", d["entradilla"], base, "fotos/01.jpg" if n else "") + top(base) + f"""
+<div class="fhead"><div class="wrap">
+<div class="crumb"><a href="{base}">Inmuebles en venta</a> › Ref. {e(d['ref'])}</div>
+<h1>{h1}</h1><div class="sub">{e(d['calle'])} · {e(d['ciudad'])}</div>
+<div class="facts"><div class="price">{eur(d['precio'])}</div>{facts}</div>
+</div></div>
+{galhtml}
+<nav class="jump"><div class="wrap"><a href="#vivienda">Inmueble</a><a href="#zona">Zona</a><a href="#hipoteca">Hipoteca</a>{jump_sim}<a href="#resenas">Reseñas</a><a href="#visita">Visita</a></div></nav>
+
+<div class="wrap"><div class="cols one"><main>
+<section id="vivienda"><h2>{'La <span class="box">vivienda</span>' if res else 'El <span class="box">inmueble</span>'}</h2>
+<p class="lead">{e(d['entradilla'])}</p>
+<div class="tiles">{tiles}</div>
+<details class="more-txt"><summary>Leer la descripción completa</summary><h3 class="dt">{e(d['titulo'])}</h3>{paras}
+<p class="ref">{' · '.join(extra)}</p></details>
+</section>
+</main></div></div>
+
+{striphtml}
+
+<div class="wrap"><div class="cols"><main>
+
+<section id="zona"><h2>La <span class="box">zona</span></h2>
+{zphtml}
+<iframe class="map" loading="lazy" title="Mapa de la zona" src="{e(mapa)}"></iframe></section>
+
+<section id="hipoteca" class="calc"><h2>Tu <span class="box">hipoteca</span></h2>
+<div class="cg"><div>
+<div class="fld"><label for="h_precio">Precio (€)</label><input id="h_precio" type="number" inputmode="numeric" step="1000" min="0"></div>
+<div class="fld"><label for="h_pct">Financiación <output id="h_pct_o"></output></label><input id="h_pct" type="range" min="50" max="100" step="5" value="{80 if res else 70}"></div>
+<div class="fld"><label for="h_anos">Plazo <output id="h_anos_o"></output></label><input id="h_anos" type="range" min="10" max="35" step="1" value="{30 if res else 20}"></div>
+<details class="adv"><summary>Ajustar interés y gastos</summary>
+<div class="fld"><label for="h_tin">Interés anual (%)</label><input id="h_tin" type="number" inputmode="decimal" step="0.05" min="0" value="2.75"></div>
+<div class="fld"><label for="h_otros">Notaría, registro, gestoría, tasación (€)</label><input id="h_otros" type="number" inputmode="numeric" step="100" min="0" value="2500"></div>
+{red}
+</details>
+</div><div class="res">
+<div class="cap">Cuota al mes</div><div class="big" id="h_cuota"></div>
+<div class="cap2">Ahorro que necesitas <b id="h_total"></b></div>
+<div class="barra"><i id="hb_e" class="c1"></i><i id="hb_i" class="c2"></i><i id="hb_o" class="c3"></i></div>
+<ul class="leg"><li><i class="c1"></i>Entrada <b id="h_entrada"></b></li><li><i class="c2"></i><span id="h_itp_l">ITP</span> <b id="h_itp"></b></li><li><i class="c3"></i>Gastos <b id="h_otros_r"></b></li></ul>
+<div class="rows"><div><span>Hipoteca</span><b id="h_prestamo"></b></div>
+<div><span>Ingresos netos orientativos</span><b id="h_ing"></b></div></div>
+<span id="h_int" hidden></span>
+</div></div>
+<p class="note">{nota_h}</p></section>
+
+{sim}
 
 {resenas()}
 
@@ -225,7 +250,6 @@ def ficha(d):
 <form id="contacto">
 <div class="fld"><label for="c_nombre">Nombre</label><input id="c_nombre" type="text" autocomplete="name" required></div>
 <div class="fld"><label for="c_tel">Teléfono</label><input id="c_tel" type="tel" autocomplete="tel" required></div>
-<textarea id="c_msg" hidden>Me gustaría visitar esta vivienda.</textarea>
 <button class="btn gold full" type="submit">Quiero visitarlo</button>
 <p class="mini">Se abre tu correo con el mensaje listo para enviar.</p></form>
 {redes("redes dark")}
@@ -233,7 +257,7 @@ def ficha(d):
 
 {footer(base)}
 <div class="bar"><a class="btn gold" href="tel:{AG['tel_raw']}">Llamar</a><a class="btn line" href="#visita">Pedir visita</a></div>
-<div class="lb" id="lb" role="dialog" aria-label="Fotos"><button class="x" id="lbx" aria-label="Cerrar">✕</button><button class="p" id="lbp" aria-label="Anterior">‹</button><img id="lbimg" alt="Foto de la vivienda"><button class="n" id="lbn" aria-label="Siguiente">›</button><div class="c" id="lbc"></div></div>
+<div class="lb" id="lb" role="dialog" aria-label="Fotos"><button class="x" id="lbx" aria-label="Cerrar">✕</button><button class="p" id="lbp" aria-label="Anterior">‹</button><img id="lbimg" alt="Foto del inmueble"><button class="n" id="lbn" aria-label="Siguiente">›</button><div class="c" id="lbc"></div></div>
 <script>window.INMUEBLE={data};</script><script src="{base}assets/app.js"></script>
 </body></html>"""
 
@@ -245,6 +269,10 @@ def main():
         os.makedirs(os.path.join(ROOT, d["slug"]), exist_ok=True)
         open(os.path.join(ROOT, d["slug"], "index.html"), "w", encoding="utf-8").write(ficha(d))
     open(os.path.join(ROOT, ".nojekyll"), "w").write("")
+    with open(os.path.join(ROOT, "_datos", "enlaces.csv"), "w", encoding="utf-8") as f:
+        f.write("referencia;tipo;direccion;precio;enlace\n")
+        for d in items:
+            f.write(f"{d['ref']};{d['tipo']};{d['calle']}, {d['ciudad']};{d['precio']};{SITE}{d['slug']}/\n")
     print("OK", len(items), "inmuebles")
 
 

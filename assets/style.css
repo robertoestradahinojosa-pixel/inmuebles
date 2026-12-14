@@ -218,3 +218,24 @@ main>#resenas{padding-bottom:50px}
 .rvh{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
 .rvh em{font-style:normal;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--navy);color:var(--gold2);padding:4px 8px;border-radius:3px}
 .rv blockquote{font-size:16.5px}
+
+/* v3: catálogo completo */
+.card .ph{position:relative;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .ph img.nofoto{object-fit:contain;padding:22%;background:var(--navy)}
+.card .tag{position:absolute;left:10px;top:10px;background:var(--navy);color:var(--gold2);font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 9px;border-radius:3px}
+.card h3{font-size:17px;margin:6px 0 4px}
+.filtros{display:flex;gap:8px;flex-wrap:wrap;padding:26px 0 0}
+.filtros button{font:inherit;font-weight:700;font-size:14.5px;padding:10px 16px;border-radius:22px;border:1px solid #cfc8b4;background:#fff;color:var(--navy);cursor:pointer}
+.filtros button.on{background:var(--navy);color:var(--gold2);border-color:var(--navy)}
+.grid{padding-top:22px}
+.gal.g3{grid-template-columns:2fr 1fr}
+.gal.g3 button:first-child{grid-row:1/3}
+.gal.g1{grid-template-columns:1fr;grid-template-rows:1fr}
+.gal.g1 button:first-child{grid-row:1}
+@media(max-width:700px){.gal.g3{grid-template-columns:1fr 1fr;grid-template-rows:2fr 1fr}.gal.g3 button:first-child{grid-row:1;grid-column:1/3}.gal.g1{grid-template-rows:1fr}.gal.g1 button:first-child{grid-column:1}}
+.tile b:only-of-type:last-child{margin-top:0}
+.dt{font-family:"Playfair Display",Georgia,serif;text-transform:none;letter-spacing:0;font-size:20px;font-weight:700;line-height:1.3;margin:10px 0}
+.tiles{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.cols.one .tiles{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}
+@media(max-width:760px){.tiles,.cols.one .tiles{grid-template-columns:repeat(2,1fr)}}

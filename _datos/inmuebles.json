@@ -1,93 +1,3225 @@
 [
-  {
-    "slug": "ref-628287784",
-    "ref": "628287784/26",
-    "titulo": "Piso de 4 habitaciones en Avenida Ponent",
-    "titulo_h1": [
-      "Piso familiar",
-      "junto al metro"
-    ],
-    "zona": "La Florida · L'Hospitalet de Llobregat",
-    "direccion": "Avenida Ponent, 08905 L'Hospitalet de Llobregat (Barcelona)",
-    "mapa_q": "Avinguda Ponent 1, 08905 L'Hospitalet de Llobregat",
-    "precio": 305000,
-    "tipo": "Piso",
-    "m2_construidos": 94,
-    "m2_utiles": 89,
-    "habitaciones": 4,
-    "banos": 2,
-    "planta": "2ª",
-    "estado": "Buen estado",
-    "num_fotos": 24,
-    "entradilla": "Cuatro habitaciones, dos baños y salón con balcón, en finca de obra vista a pocos pasos del metro.",
-    "parrafos": [
-      "La vivienda se organiza alrededor de un salón-comedor amplio, con grandes ventanales y acceso directo a un balcón exterior con vistas despejadas a la calle y al arbolado.",
-      "Las cuatro habitaciones admiten distintas distribuciones: dormitorios, despacho o zona de estudio. Hay dos baños, uno completo con bañera y otro de cortesía.",
-      "La cocina es independiente, está equipada, tiene espacio para desayunar y da paso a una galería con zona de lavado. El piso se vende amueblado, tal como aparece en las fotografías, y está listo para entrar a vivir o para actualizarlo a tu gusto."
-    ],
-    "zona_puntos": [
-      [
-        "metro",
-        "Metro L1",
-        "Florida y Torrassa (L9S, L10S)"
-      ],
-      [
-        "ciudad",
-        "Barcelona",
-        "Directo a Plaça Espanya"
-      ],
-      [
-        "tienda",
-        "Todo a mano",
-        "Mercado, colegios y salud"
-      ],
-      [
-        "arbol",
-        "Zonas verdes",
-        "Parque de Les Planes"
-      ]
-    ],
-    "destacados": [
-      [
-        "cama",
-        "4 habitaciones",
-        "Dormitorios o despacho"
-      ],
-      [
-        "bano",
-        "2 baños",
-        "Completo y cortesía"
-      ],
-      [
-        "sol",
-        "Salón luminoso",
-        "Grandes ventanales"
-      ],
-      [
-        "balcon",
-        "Balcón exterior",
-        "Vistas despejadas"
-      ],
-      [
-        "cocina",
-        "Cocina independiente",
-        "Equipada, con office"
-      ],
-      [
-        "lavado",
-        "Galería",
-        "Zona de lavado"
-      ],
-      [
-        "finca",
-        "Finca señorial",
-        "Obra vista"
-      ],
-      [
-        "sofa",
-        "Amueblado",
-        "Listo para entrar"
-      ]
-    ]
-  }
+ {
+  "id": "402617",
+  "slug": "local-comercial-calle-de-lluc-402617",
+  "ref": "LLUC//26",
+  "tipo": "Local comercial",
+  "residencial": false,
+  "precio": 107000,
+  "m2_construidos": 30,
+  "m2_utiles": 28,
+  "parcela": null,
+  "habitaciones": 0,
+  "banos": 0,
+  "planta": "",
+  "estado": "Bueno",
+  "ciudad": "Barcelona",
+  "barrio": "Porta",
+  "calle": "Calle de Lluc",
+  "zona": "Porta · Barcelona",
+  "mapa_q": "Calle de Lluc, Barcelona",
+  "titulo": "Local en Venta - Oportunidad Única en la Ciudad",
+  "h1": [
+   "Local comercial",
+   "en Porta"
+  ],
+  "entradilla": "Descubre este espectacular local totalmente reformado a estrenar, ideal para emprender tu negocio.",
+  "parrafos": [
+   "Descubre este espectacular local totalmente reformado a estrenar, ideal para emprender tu negocio. Con un diseño moderno y funcional, el espacio abierto que combina salón y cocina ofrece una sensación de amplitud y luminosidad, perfecta para atraer a tus clientes. La cocina, equipada con electrodomésticos de calidad, es un sueño para cualquier chef o amante de la gastronomía.",
+   "El suelo porcelánico no solo aporta elegancia, sino que también es resistente y de fácil mantenimiento, lo que te permitirá centrarte en lo que realmente importa: hacer crecer tu negocio. Además, cuenta con un práctico altillo que puede ser utilizado como zona de almacenaje o descanso, optimizando cada rincón del local. El baño ha sido completamente reformado y cuenta con un plato de ducha, brindando comodidad tanto a clientes como a empleados.",
+   "La instalación eléctrica ha sido renovada por fases y las bajantes actualizadas, garantizando un funcionamiento seguro y eficiente. Ubicado a pie de calle, este local se encuentra en una zona estratégica, cerca de la Plaza de la República, el Parc de la Guineueta y la estación de metro Llucmajor (L4). Rodeado de comercios, supermercados, centros educativos y un centro médico, disfrutarás de una excelente conexión con el transporte público.",
+   "Con 30 m² construidos y 28 m² útiles, este local es la oportunidad perfecta para dar el siguiente paso en tu proyecto empresarial. ¡No dejes pasar esta ocasión y ven a visitarlo!"
+  ],
+  "destacados": [
+   [
+    "m2",
+    "30 m²",
+    "Construidos"
+   ],
+   [
+    "sol",
+    "Luminoso",
+    ""
+   ],
+   [
+    "ok",
+    "Reformado",
+    ""
+   ],
+   [
+    "cocina",
+    "Cocina equipada",
+    ""
+   ],
+   [
+    "m2",
+    "Altillo",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "metro",
+    "Metro",
+    "En la zona"
+   ],
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 0
+ },
+ {
+  "id": "402600",
+  "slug": "piso-plaza-de-ca-l-escori-402600",
+  "ref": "CAL'ESCORI//26",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 229000,
+  "m2_construidos": 120,
+  "m2_utiles": 100,
+  "parcela": null,
+  "habitaciones": 3,
+  "banos": 3,
+  "planta": "1ª",
+  "estado": "Muy bueno",
+  "ciudad": "El Vendrell",
+  "barrio": "El Vendrell",
+  "calle": "Plaza de Ca l'Escori",
+  "zona": "El Vendrell",
+  "mapa_q": "Plaza de Ca l'Escori, El Vendrell",
+  "titulo": "Piso de 120 m² en venta en el centro de El Vendrell",
+  "h1": [
+   "Piso",
+   "en El Vendrell"
+  ],
+  "entradilla": "Vivienda situada en una finca con ascensor. Dispone de 3 habitaciones, una de ellas tipo suite con baño, 3 baños, salón comedor de 20 m² y terraza de 20 m².",
+  "parrafos": [
+   "Vivienda situada en una finca con ascensor. Dispone de 3 habitaciones, una de ellas tipo suite con baño, 3 baños, salón comedor de 20 m² y terraza de 20 m².",
+   "Recién pintado y muy soleado. Cuenta con calefacción de gas natural, aire acondicionado y ventanas de aluminio con doble cristal.",
+   "Plaza de parking incluida en el precio. El precio de venta es de 229.000 €.",
+   "Contacta con Estrada & Asociados para más información o para concertar una visita."
+  ],
+  "destacados": [
+   [
+    "cama",
+    "3 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "3 baños",
+    ""
+   ],
+   [
+    "m2",
+    "120 m²",
+    "Construidos"
+   ],
+   [
+    "planta",
+    "Planta 1ª",
+    ""
+   ],
+   [
+    "planta",
+    "Ascensor",
+    ""
+   ],
+   [
+    "balcon",
+    "Terraza",
+    ""
+   ],
+   [
+    "finca",
+    "Parking",
+    ""
+   ],
+   [
+    "sol",
+    "Calefacción",
+    ""
+   ]
+  ],
+  "zona_puntos": [],
+  "num_fotos": 16
+ },
+ {
+  "id": "402382",
+  "slug": "piso-avenida-ponent-402382",
+  "ref": "AVENIDAPONENT//26",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 305000,
+  "m2_construidos": 94,
+  "m2_utiles": 89,
+  "parcela": null,
+  "habitaciones": 4,
+  "banos": 2,
+  "planta": "2ª",
+  "estado": "Bueno",
+  "ciudad": "L'Hospitalet de Llobregat",
+  "barrio": "Florida",
+  "calle": "Avenida Ponent",
+  "zona": "Florida · L'Hospitalet de Llobregat",
+  "mapa_q": "Avenida Ponent, L'Hospitalet de Llobregat",
+  "titulo": "Piso de 4 habitaciones en Avenida Ponent",
+  "h1": [
+   "Piso familiar",
+   "junto al metro"
+  ],
+  "entradilla": "Cuatro habitaciones, dos baños y salón con balcón, en finca de obra vista a pocos pasos del metro.",
+  "parrafos": [
+   "¡Espacio, luz natural y una ubicación inmejorable!",
+   "Estrada & Asociados presenta esta magnífica vivienda situada en una elegante finca señorial de obra vista, a escasos pasos del metro, ideal para familias que buscan amplitud, comodidad y excelentes comunicaciones.",
+   "La vivienda destaca por su amplio salón-comedor, un espacio acogedor y luminoso con grandes ventanales que proporcionan abundante luz natural y acceso directo a un agradable balcón exterior.",
+   "Dispone de 4 habitaciones, con diferentes posibilidades de distribución, perfectas para adaptarse a las necesidades de toda la familia, ya sea como dormitorios, despacho o zona de estudio.",
+   "Cuenta con 2 baños, uno completo con bañera y otro de cortesía, aportando comodidad y funcionalidad al día a día.",
+   "La cocina es independiente, está completamente equipada y dispone de espacio para desayunar, además de acceso a una práctica galería destinada a la zona de lavado.",
+   "Entre sus características destacan:",
+   "4 habitaciones, ideales para familias numerosas.",
+   "2 baños, uno completo y otro de cortesía.",
+   "Amplio salón-comedor con salida al balcón.",
+   "Balcón exterior con vistas despejadas hacia la calle y zonas arboladas.",
+   "Cocina independiente totalmente equipada.",
+   "Galería y zona de lavadero.",
+   "Finca señorial de obra vista, con una imagen elegante y distinguida.",
+   "Excelente ubicación junto al metro, con todos los servicios y comercios a pocos pasos.",
+   "Se vende completamente amueblado, tal como se muestra en las fotografías.",
+   "Una vivienda muy bien conservada, con estancias amplias y una distribución funcional, perfecta tanto para entrar a vivir desde el primer día como para actualizarla a tu gusto con el paso del tiempo.",
+   "Su amplitud, sus cuatro habitaciones, la finca de obra vista y su proximidad al metro convierten este piso en una excelente oportunidad para quienes buscan una vivienda familiar.",
+   "¡No dejes escapar esta oportunidad! Contacta con Estrada & Asociados y ven a descubrir personalmente todo lo que puede ofrecerte esta vivienda."
+  ],
+  "destacados": [
+   [
+    "cama",
+    "4 habitaciones",
+    "Dormitorios o despacho"
+   ],
+   [
+    "bano",
+    "2 baños",
+    "Completo y cortesía"
+   ],
+   [
+    "sol",
+    "Salón luminoso",
+    "Grandes ventanales"
+   ],
+   [
+    "balcon",
+    "Balcón exterior",
+    "Vistas despejadas"
+   ],
+   [
+    "cocina",
+    "Cocina independiente",
+    "Equipada, con office"
+   ],
+   [
+    "lavado",
+    "Galería",
+    "Zona de lavado"
+   ],
+   [
+    "finca",
+    "Finca señorial",
+    "Obra vista"
+   ],
+   [
+    "sofa",
+    "Amueblado",
+    "Listo para entrar"
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "metro",
+    "Metro L1",
+    "Florida y Torrassa (L9S, L10S)"
+   ],
+   [
+    "ciudad",
+    "Barcelona",
+    "Directo a Plaça Espanya"
+   ],
+   [
+    "tienda",
+    "Todo a mano",
+    "Mercado, colegios y salud"
+   ],
+   [
+    "arbol",
+    "Zonas verdes",
+    "Parque de Les Planes"
+   ]
+  ],
+  "num_fotos": 24
+ },
+ {
+  "id": "402379",
+  "slug": "piso-calle-de-roger-de-flor-402379",
+  "ref": "ROGERDEFLOR//26",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 360000,
+  "m2_construidos": 60,
+  "m2_utiles": 55,
+  "parcela": null,
+  "habitaciones": 3,
+  "banos": 1,
+  "planta": "3ª",
+  "estado": "Reformado",
+  "ciudad": "Barcelona",
+  "barrio": "Dreta Eixample",
+  "calle": "Calle de Roger de Flor",
+  "zona": "Dreta Eixample · Barcelona",
+  "mapa_q": "Calle de Roger de Flor, Barcelona",
+  "titulo": "Piso reformado de 3 habitaciones con ascensor en el Eixample de Barcelona",
+  "h1": [
+   "Piso",
+   "en Dreta Eixample"
+  ],
+  "entradilla": "Desde Estrada & Asociados les presentamos esta vivienda situada en la calle Roger de Flor, en pleno barrio del Eixample de Barcelona, una zona consolidada y muy demandada por su…",
+  "parrafos": [
+   "Desde Estrada & Asociados les presentamos esta vivienda situada en la calle Roger de Flor, en pleno barrio del Eixample de Barcelona, una zona consolidada y muy demandada por su ubicación y amplia oferta de servicios.",
+   "La vivienda dispone de 54 m² construidos y se encuentra en una tercera planta de una finca clásica de 1936 que cuenta con ascensor.",
+   "El piso ha sido reformado integralmente y ofrece una distribución funcional y bien aprovechada, ideal para quienes buscan una vivienda cómoda y lista para entrar a vivir.",
+   "La vivienda dispone de:",
+   "3 habitaciones, con diferentes posibilidades de distribución como dormitorios, despacho o zona de estudio.",
+   "1 baño completo.",
+   "Salón-comedor.",
+   "Vivienda reformada integralmente.",
+   "Tercera planta.",
+   "Finca con ascensor.",
+   "Edificio clásico de 1936.",
+   "Una excelente oportunidad tanto para establecer tu residencia habitual como para invertir en una de las zonas más demandadas de Barcelona.",
+   "¿TIENES UNA VIVIENDA Y QUIERES CAMBIARLA POR ESTA?",
+   "En Estrada & Asociados aceptamos tu vivienda como parte de la operación y te ayudamos a coordinar la venta y la compra.",
+   "Disponemos de departamento financiero propio para asesorarte y ayudarte a conseguir la financiación que mejor se adapte a tus necesidades.",
+   "Contacta con nosotros para ampliar información y concertar una visita.",
+   "Estrada & Asociados | Profesionales inmobiliarios desde 1997."
+  ],
+  "destacados": [
+   [
+    "cama",
+    "3 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "1 baño",
+    ""
+   ],
+   [
+    "m2",
+    "60 m²",
+    "Construidos"
+   ],
+   [
+    "planta",
+    "Planta 3ª",
+    ""
+   ],
+   [
+    "planta",
+    "Ascensor",
+    ""
+   ],
+   [
+    "ok",
+    "Reformado",
+    ""
+   ]
+  ],
+  "zona_puntos": [],
+  "num_fotos": 23
+ },
+ {
+  "id": "402378",
+  "slug": "local-comercial-calle-de-valeta-402378",
+  "ref": "VALETA//26",
+  "tipo": "Local comercial",
+  "residencial": false,
+  "precio": 260000,
+  "m2_construidos": 218,
+  "m2_utiles": 214,
+  "parcela": null,
+  "habitaciones": 0,
+  "banos": 1,
+  "planta": "Bajos",
+  "estado": "Bueno",
+  "ciudad": "L'Hospitalet de Llobregat",
+  "barrio": "Centre",
+  "calle": "Calle de Valeta",
+  "zona": "Centre · L'Hospitalet de Llobregat",
+  "mapa_q": "Calle de Valeta, L'Hospitalet de Llobregat",
+  "titulo": "Amplio local comercial de 214 m² en Sanfeliu, zona en crecimiento residencial",
+  "h1": [
+   "Local comercial",
+   "en Centre"
+  ],
+  "entradilla": "Estrada & Asociados presenta este amplio local comercial de 214 m², situado a pie de calle en la calle Valeta, en el barrio de Sanfeliu, L’Hospitalet de Llobregat.",
+  "parrafos": [
+   "Estrada & Asociados presenta este amplio local comercial de 214 m², situado a pie de calle en la calle Valeta, en el barrio de Sanfeliu, L’Hospitalet de Llobregat.",
+   "Ubicado en un entorno residencial en crecimiento, con varios edificios de nueva construcción y una progresiva renovación urbanística, lo que ofrece interesantes oportunidades para la implantación de nuevos negocios y servicios de proximidad.",
+   "El local dispone de una distribución principalmente diáfana, amplios espacios, zona de aseo, suelo de terrazo y acceso directo desde la calle con persianas metálicas.",
+   "Actualmente se encuentra para reformar, ofreciendo múltiples posibilidades de distribución y adaptación en función de la actividad que se quiera desarrollar.",
+   "Características principales:",
+   "214 m² de superficie según Catastro.",
+   "Situado a pie de calle.",
+   "Amplios espacios diáfanos.",
+   "Aseo independiente.",
+   "Persianas metálicas.",
+   "Entorno residencial con edificios de nueva construcción.",
+   "Buena comunicación mediante transporte público.",
+   "Múltiples posibilidades comerciales.",
+   "Ideal para supermercados, comercios de proximidad, centros de formación, oficinas, centros de estética, almacenes u otras actividades compatibles con la normativa municipal.",
+   "Una interesante oportunidad tanto para emprendedores como para inversores que busquen establecerse en una zona con proyección de crecimiento residencial y comercial.",
+   "Contacta con Estrada & Asociados para ampliar información y concertar una visita sin compromiso.",
+   "Las fotografías han sido editadas digitalmente para mejorar la iluminación y la presentación del inmueble."
+  ],
+  "destacados": [
+   [
+    "bano",
+    "1 baño",
+    ""
+   ],
+   [
+    "m2",
+    "218 m²",
+    "Construidos"
+   ],
+   [
+    "planta",
+    "A pie de calle",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 10
+ },
+ {
+  "id": "402376",
+  "slug": "local-comercial-avenida-ponent-402376",
+  "ref": "PONENT//26",
+  "tipo": "Local comercial",
+  "residencial": false,
+  "precio": 118000,
+  "m2_construidos": 45,
+  "m2_utiles": 42,
+  "parcela": null,
+  "habitaciones": 0,
+  "banos": 4,
+  "planta": "Bajos",
+  "estado": "Bueno",
+  "ciudad": "L'Hospitalet de Llobregat",
+  "barrio": "Florida",
+  "calle": "Avenida Ponent",
+  "zona": "Florida · L'Hospitalet de Llobregat",
+  "mapa_q": "Avenida Ponent, L'Hospitalet de Llobregat",
+  "titulo": "Local comercial en venta en L’Hospitalet de Llobregat – 118.000 €",
+  "h1": [
+   "Local comercial",
+   "en Florida"
+  ],
+  "entradilla": "Local vendido con inquilinos y contrato de arrendamiento vigente hasta el 1 de junio de 2029.",
+  "parrafos": [
+   "Características principales",
+   "Local a pie de calle.",
+   "Fachada con acceso directo desde la acera.",
+   "Zona de atención al público con mesas.",
+   "Barra mostrador equipada.",
+   "Cocina instalada, sin salida de humos.",
+   "Aseo.",
+   "Almacén independiente.",
+   "Iluminación empotrada LED.",
+   "Aire acondicionado.",
+   "Actualmente en funcionamiento.",
+   "Local vendido con inquilinos y contrato de arrendamiento vigente hasta el 1 de junio de 2029.",
+   "Precio de venta: 118.000 €.",
+   "Descripción del espacio",
+   "Excelente oportunidad de inversión en L’Hospitalet de Llobregat.",
+   "Se comercializa local comercial a pie de calle, actualmente alquilado y en funcionamiento, ideal para inversores que buscan adquirir un inmueble con un contrato de arrendamiento vigente.",
+   "El local dispone de una distribución práctica y bien aprovechada, con zona de atención al público, varias mesas, barra mostrador y cocina equipada con mobiliario de acero inoxidable y espacio de preparación. No dispone de salida de humos.",
+   "Cuenta también con aseo y almacén independiente, además de aire acondicionado e iluminación LED empotrada.",
+   "Su fachada y acceso directo desde la calle aportan visibilidad comercial en un entorno consolidado.",
+   "Oportunidad de inversión – Local con inquilinos",
+   "El inmueble se vende con un contrato de arrendamiento actualmente en vigor, que deberá respetarse hasta el 1 de junio de 2029, conforme a sus condiciones contractuales.",
+   "Esta operación está especialmente dirigida a inversores interesados en adquirir un activo comercial que ya se encuentra arrendado, sin necesidad de buscar inicialmente un nuevo inquilino.",
+   "El comprador adquirirá la propiedad del local y asumirá la posición de arrendador en los términos legalmente aplicables.",
+   "Precio de venta: 118.000 €.",
+   "Ubicación y entorno comercial",
+   "Situado en una calle comercial de L’Hospitalet de Llobregat, a escasos metros de una estación de metro.",
+   "El entorno combina edificios residenciales, comercios de proximidad, establecimientos de restauración y servicios, favoreciendo la actividad comercial y el tránsito peatonal.",
+   "La proximidad al transporte público facilita el acceso tanto de clientes como de trabajadores.",
+   "Opciones de financiación a medida",
+   "Desde Estrada & Asociados ofrecemos asesoramiento personalizado para estudiar las distintas alternativas de financiación para la adquisición de locales comerciales.",
+   "Analizamos cada operación en función del perfil del comprador, su capacidad financiera y sus objetivos de inversión.",
+   "Nuestro equipo acompaña al comprador durante todo el proceso, desde el estudio de viabilidad hasta la firma ante notario.",
+   "Preguntas frecuentes",
+   "¿El local se vende con inquilinos?",
+   "Sí. Actualmente existe un contrato de arrendamiento vigente que deberá respetarse hasta el 1 de junio de 2029, conforme a lo pactado y a la normativa aplicable.",
+   "¿Se puede disponer del local inmediatamente?",
+   "No se entrega libre de ocupantes. El comprador adquiere el inmueble con el arrendamiento vigente.",
+   "¿Tiene salida de humos?",
+   "No. El local dispone de una zona de cocina instalada, pero no cuenta con salida de humos.",
+   "¿Es una buena oportunidad para inversores?",
+   "Puede resultar interesante para quienes buscan un local comercial ya arrendado, con la posibilidad de percibir rentas desde la adquisición, sujeto al cumplimiento del contrato.",
+   "¿Se puede financiar la compra?",
+   "Sí, podemos estudiar las opciones de financiación disponibles según el perfil económico del comprador y las condiciones de las entidades financieras."
+  ],
+  "destacados": [
+   [
+    "bano",
+    "4 baños",
+    ""
+   ],
+   [
+    "m2",
+    "45 m²",
+    "Construidos"
+   ],
+   [
+    "planta",
+    "A pie de calle",
+    ""
+   ],
+   [
+    "sol",
+    "Aire acondicionado",
+    ""
+   ],
+   [
+    "cocina",
+    "Cocina equipada",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "metro",
+    "Metro",
+    "En la zona"
+   ],
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 6
+ },
+ {
+  "id": "402374",
+  "slug": "piso-calle-de-l-alegria-402374",
+  "ref": "ALEGRIA//26",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 192000,
+  "m2_construidos": 74,
+  "m2_utiles": 73,
+  "parcela": null,
+  "habitaciones": 4,
+  "banos": 1,
+  "planta": "3ª",
+  "estado": "Bueno",
+  "ciudad": "L'Hospitalet de Llobregat",
+  "barrio": "Florida",
+  "calle": "Calle de l'Alegria",
+  "zona": "Florida · L'Hospitalet de Llobregat",
+  "mapa_q": "Calle de l'Alegria, L'Hospitalet de Llobregat",
+  "titulo": "Piso exterior de 4 habitaciones en L’Hospitalet de Llobregat",
+  "h1": [
+   "Piso",
+   "en Florida"
+  ],
+  "entradilla": "Desde Estrada & Asociados les presentamos esta vivienda exterior, situada en una cuarta planta real, con una distribución funcional y bien aprovechada, ideal para familias que…",
+  "parrafos": [
+   "Desde Estrada & Asociados les presentamos esta vivienda exterior, situada en una cuarta planta real, con una distribución funcional y bien aprovechada, ideal para familias que necesitan amplitud y diferentes espacios independientes.",
+   "La vivienda dispone de:",
+   "4 habitaciones, ideales como dormitorios, despacho o zona de estudio.",
+   "Salón-comedor exterior con entrada de luz natural.",
+   "Cocina independiente equipada con horno, encimera de gas y amplio espacio de almacenamiento.",
+   "Baño completo con plato de ducha y mampara.",
+   "Carpintería exterior de aluminio.",
+   "Suelos de terrazo.",
+   "Puertas interiores de madera.",
+   "La vivienda se encuentra en buen estado de conservación y ofrece múltiples posibilidades de personalización para adaptarla a las necesidades de sus nuevos propietarios.",
+   "Una excelente oportunidad tanto para establecer tu residencia habitual como para invertir en L’Hospitalet de Llobregat.",
+   "¿TIENES UNA VIVIENDA Y QUIERES CAMBIARLA POR ESTA?",
+   "En Estrada & Asociados aceptamos tu vivienda como parte de la operación y te ayudamos a coordinar la venta y la compra.",
+   "Disponemos de departamento financiero propio para asesorarte y ayudarte a conseguir la financiación que mejor se adapte a tus necesidades.",
+   "Contacta con nosotros para ampliar información y concertar una visita.",
+   "Estrada & Asociados | Profesionales inmobiliarios desde 1997."
+  ],
+  "destacados": [
+   [
+    "cama",
+    "4 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "1 baño",
+    ""
+   ],
+   [
+    "m2",
+    "74 m²",
+    "Construidos"
+   ],
+   [
+    "planta",
+    "Planta 3ª",
+    ""
+   ],
+   [
+    "sol",
+    "Exterior",
+    ""
+   ],
+   [
+    "sol",
+    "Luminoso",
+    ""
+   ],
+   [
+    "cocina",
+    "Cocina equipada",
+    ""
+   ]
+  ],
+  "zona_puntos": [],
+  "num_fotos": 18
+ },
+ {
+  "id": "401952",
+  "slug": "solar-urbano-pasaje-d-oliveras-401952",
+  "ref": "PASSATGED'OLIVERAS//",
+  "tipo": "Solar urbano",
+  "residencial": false,
+  "precio": 300000,
+  "m2_construidos": 162,
+  "m2_utiles": null,
+  "parcela": null,
+  "habitaciones": 0,
+  "banos": 0,
+  "planta": "",
+  "estado": "",
+  "ciudad": "L'Hospitalet de Llobregat",
+  "barrio": "Torrassa",
+  "calle": "Pasaje d'Oliveras",
+  "zona": "Torrassa · L'Hospitalet de Llobregat",
+  "mapa_q": "Pasaje d'Oliveras, L'Hospitalet de Llobregat",
+  "titulo": "Terreno urbano de 168 m² en La Torrassa, L’Hospitalet de Llobregat",
+  "h1": [
+   "Solar urbano",
+   "en Torrassa"
+  ],
+  "entradilla": "Desde Estrada & Asociados presentamos este terreno urbano de 168 m² de superficie gráfica y 137 m² construidos, según Catastro, situado en el barrio de La Torrassa, en…",
+  "parrafos": [
+   "Desde Estrada & Asociados presentamos este terreno urbano de 168 m² de superficie gráfica y 137 m² construidos, según Catastro, situado en el barrio de La Torrassa, en L’Hospitalet de Llobregat.",
+   "Actualmente, la parcela cuenta con dos viviendas, patios interiores y zonas exteriores, sin división horizontal. Dispone de acceso directo desde la calle y una fachada con elementos arquitectónicos ornamentales que aportan carácter a la propiedad.",
+   "Por sus características y dimensiones, ofrece diferentes posibilidades de rehabilitación o desarrollo de un nuevo proyecto inmobiliario, sujeto a la normativa urbanística vigente.",
+   "Su ubicación es uno de sus principales atractivos, en una zona consolidada, bien comunicada mediante transporte público y rodeada de comercios, supermercados, colegios y todos los servicios necesarios para el día a día.",
+   "Una interesante oportunidad para inversores, promotores inmobiliarios o particulares que busquen desarrollar un proyecto residencial en L’Hospitalet de Llobregat.",
+   "¡Contacta con Estrada & Asociados y ven a visitarlo!",
+   "¿TIENES UNA VIVIENDA Y QUIERES CAMBIARLA POR ESTA PROPIEDAD?",
+   "En Estrada & Asociados aceptamos tu vivienda como parte de la operación. Ponte en contacto con nosotros y estudiaremos tu propuesta de forma personalizada y sin compromiso."
+  ],
+  "destacados": [
+   [
+    "m2",
+    "162 m²",
+    "Construidos"
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ],
+   [
+    "ok",
+    "Colegios",
+    "En la zona"
+   ],
+   [
+    "ciudad",
+    "Bien comunicado",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 5
+ },
+ {
+  "id": "401887",
+  "slug": "piso-calle-de-les-camelies-401887",
+  "ref": "CAMèLIES//26",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 215000,
+  "m2_construidos": 59,
+  "m2_utiles": 54,
+  "parcela": null,
+  "habitaciones": 2,
+  "banos": 1,
+  "planta": "2ª",
+  "estado": "Muy bueno",
+  "ciudad": "Cornellà de Llobregat",
+  "barrio": "Sant Ildefons",
+  "calle": "Calle de les Camèlies",
+  "zona": "Sant Ildefons · Cornellà de Llobregat",
+  "mapa_q": "Calle de les Camèlies, Cornellà de Llobregat",
+  "titulo": "Piso exterior de 2 habitaciones con ascensor en Cornellà de Llobregat",
+  "h1": [
+   "Piso",
+   "en Sant Ildefons"
+  ],
+  "entradilla": "Desde Estrada & Asociados presentamos esta vivienda de 59 m² construidos y 54 m² útiles, situada en la calle Camèlies, en Cornellà de Llobregat.",
+  "parrafos": [
+   "Desde Estrada & Asociados presentamos esta vivienda de 59 m² construidos y 54 m² útiles, situada en la calle Camèlies, en Cornellà de Llobregat.",
+   "El piso se encuentra en una segunda planta de una finca con ascensor y se distribuye en 2 habitaciones, 1 baño completo y zona de día. Es una vivienda exterior, construida en 1963.",
+   "Se encuentra en un estado de conservación correcto, aunque mantiene sus acabados de origen, ofreciendo la posibilidad de actualizarla y adaptarla al gusto y las necesidades de sus nuevos propietarios.",
+   "Una vivienda interesante para quienes buscan su primera residencia o para inversores que quieran adquirir un inmueble con posibilidades en Cornellà de Llobregat.",
+   "¡Contacta con Estrada & Asociados y ven a visitarlo!",
+   "Precio: 215.000 €",
+   "¿TIENES UNA VIVIENDA Y QUIERES CAMBIARLA POR ESTA?",
+   "En Estrada & Asociados aceptamos tu vivienda como parte de la operación. Ponte en contacto con nosotros y estudiaremos tu propuesta de forma personalizada y sin compromiso."
+  ],
+  "destacados": [
+   [
+    "cama",
+    "2 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "1 baño",
+    ""
+   ],
+   [
+    "m2",
+    "59 m²",
+    "Construidos"
+   ],
+   [
+    "planta",
+    "Planta 2ª",
+    ""
+   ],
+   [
+    "planta",
+    "Ascensor",
+    ""
+   ],
+   [
+    "sol",
+    "Exterior",
+    ""
+   ]
+  ],
+  "zona_puntos": [],
+  "num_fotos": 10
+ },
+ {
+  "id": "401822",
+  "slug": "edificio-calle-sant-feliu-401822",
+  "ref": "SANTFELIU//26",
+  "tipo": "Edificio",
+  "residencial": false,
+  "precio": 750000,
+  "m2_construidos": 250,
+  "m2_utiles": null,
+  "parcela": null,
+  "habitaciones": 0,
+  "banos": 0,
+  "planta": "",
+  "estado": "Bueno",
+  "ciudad": "L'Hospitalet de Llobregat",
+  "barrio": "Centre",
+  "calle": "Calle Sant Feliu",
+  "zona": "Centre · L'Hospitalet de Llobregat",
+  "mapa_q": "Calle Sant Feliu, L'Hospitalet de Llobregat",
+  "titulo": "Edificio en Calle Sant Feliu",
+  "h1": [
+   "Edificio",
+   "en Centre"
+  ],
+  "entradilla": "Edificio esquinero con fachada a dos calles, que reúne un local de 134 m² y una vivienda de 135 m², con una superficie total actual de 269 m².",
+  "parrafos": [
+   "Edificio esquinero con fachada a dos calles, que reúne un local de 134 m² y una vivienda de 135 m², con una superficie total actual de 269 m². Una propiedad con posibilidades tanto para quienes buscan combinar vivienda y actividad profesional como para quienes desean desarrollar un proyecto inmobiliario.",
+   "La planta baja dispone de un local a pie de calle de 134 m², con amplia fachada y la visibilidad que aporta su ubicación en esquina. En la planta superior se encuentra la vivienda de 135 m², con ventanas orientadas a ambas calles y múltiples posibilidades para adaptarla a las necesidades del futuro propietario.",
+   "Uno de sus principales atractivos es el derecho de vuelo para dos plantas adicionales, que aporta potencial de ampliación al conjunto. Su desarrollo estará sujeto a la viabilidad técnica y urbanística y a la obtención de las licencias correspondientes.",
+   "Una oportunidad para adquirir un edificio con presencia, amplitud y proyección en L’Hospitalet de Llobregat.",
+   "Contacta con nosotros para más información y concertar una visita."
+  ],
+  "destacados": [
+   [
+    "m2",
+    "250 m²",
+    "Construidos"
+   ]
+  ],
+  "zona_puntos": [],
+  "num_fotos": 4
+ },
+ {
+  "id": "401820",
+  "slug": "local-comercial-calle-vista-alegre-401820",
+  "ref": "VISTAALEGRE/26",
+  "tipo": "Local comercial",
+  "residencial": false,
+  "precio": 55000,
+  "m2_construidos": 28,
+  "m2_utiles": 25,
+  "parcela": null,
+  "habitaciones": 0,
+  "banos": 1,
+  "planta": "Bajos",
+  "estado": "Bueno",
+  "ciudad": "Cornellà de Llobregat",
+  "barrio": "Gavarra",
+  "calle": "Calle Vista Alegre",
+  "zona": "Gavarra · Cornellà de Llobregat",
+  "mapa_q": "Calle Vista Alegre, Cornellà de Llobregat",
+  "titulo": "Local comercial en Calle Vista Alegre",
+  "h1": [
+   "Local comercial",
+   "en Gavarra"
+  ],
+  "entradilla": "Local comercial de 25 m² ubicado en Cornellà, una opción interesante tanto para emprendedores que buscan un espacio propio como para inversores que quieran adquirir un activo…",
+  "parrafos": [
+   "Local comercial de 25 m² ubicado en Cornellà, una opción interesante tanto para emprendedores que buscan un espacio propio como para inversores que quieran adquirir un activo comercial con una inversión ajustada.",
+   "El local dispone de una distribución funcional en dos estancias, lo que permite separar cómodamente la zona de recepción o atención al cliente de una segunda sala de trabajo, despacho, consulta o almacén.",
+   "Cuenta con entrada directa desde la calle y también con acceso desde el vestíbulo de la escalera, aportando mayor comodidad y versatilidad en el uso diario. El inmueble dispone de suelo de parquet, que ofrece una imagen cálida, cuidada y profesional.",
+   "Anteriormente estuvo destinado a consulta de fisioterapia, por lo que resulta especialmente adecuado para actividades vinculadas al ámbito sanitario, bienestar, estética, terapias, despacho profesional, oficina o pequeño comercio.",
+   "Por ubicación, precio y características, se trata de una oportunidad competitiva para iniciar una actividad profesional o invertir en un local práctico, accesible y con múltiples posibilidades.",
+   "Características principales:",
+   "Ubicado en Cornellà",
+   "Entrada directa desde la calle",
+   "Acceso desde vestíbulo de escalera",
+   "Distribuido en dos estancias",
+   "Suelo de parquet",
+   "Anteriormente destinado a consulta de fisioterapia",
+   "Ideal para consulta, despacho, estética, oficina o pequeño negocio."
+  ],
+  "destacados": [
+   [
+    "bano",
+    "1 baño",
+    ""
+   ],
+   [
+    "m2",
+    "28 m²",
+    "Construidos"
+   ],
+   [
+    "planta",
+    "A pie de calle",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ],
+   [
+    "arbol",
+    "Parques",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 8
+ },
+ {
+  "id": "401819",
+  "slug": "local-comercial-calle-renclusa-401819",
+  "ref": "RENCLUSA//26",
+  "tipo": "Local comercial",
+  "residencial": false,
+  "precio": 109000,
+  "m2_construidos": 65,
+  "m2_utiles": 63,
+  "parcela": null,
+  "habitaciones": 0,
+  "banos": 2,
+  "planta": "Bajos",
+  "estado": "Bueno",
+  "ciudad": "L'Hospitalet de Llobregat",
+  "barrio": "Florida",
+  "calle": "Calle Renclusa",
+  "zona": "Florida · L'Hospitalet de Llobregat",
+  "mapa_q": "Calle Renclusa, L'Hospitalet de Llobregat",
+  "titulo": "Local comercial en Calle Renclusa",
+  "h1": [
+   "Local comercial",
+   "en Florida"
+  ],
+  "entradilla": "Se ofrece local comercial de 65 m², situado a pie de calle y en esquina, con tres escaparates que proporcionan una excelente visibilidad comercial y abundante luz natural.",
+  "parrafos": [
+   "Se ofrece local comercial de 65 m², situado a pie de calle y en esquina, con tres escaparates que proporcionan una excelente visibilidad comercial y abundante luz natural.",
+   "Actualmente acondicionado como peluquería y salón de belleza, dispone de una distribución funcional, con una amplia zona principal de atención al público, espacio de trabajo, zona independiente y dos baños.",
+   "El local destaca por su decoración, con paredes revestidas parcialmente en piedra decorativa, suelos de acabado imitación madera e iluminación empotrada, creando un ambiente acogedor y con personalidad.",
+   "Características principales:",
+   "65 m² de superficie.",
+   "Local esquinero a pie de calle.",
+   "Tres escaparates con gran visibilidad.",
+   "Licencia de actividad de peluquería y salón de belleza.",
+   "Dos baños.",
+   "Persianas eléctricas.",
+   "Instalación eléctrica renovada según normativa.",
+   "Paredes revestidas parcialmente en piedra decorativa.",
+   "Aire acondicionado.",
+   "Amplia zona principal y estancia independiente.",
+   "Espacio de recepción y atención al cliente.",
+   "Zona equipada con lavacabezas y puestos de peluquería.",
+   "Una excelente oportunidad para emprendedores y profesionales del sector de la belleza y la estética que busquen establecer su negocio en un local con instalaciones ya adaptadas para esta actividad, evitando gran parte de la inversión inicial en acondicionamiento.",
+   "Gracias a su ubicación esquinera, sus tres escaparates y su distribución, también ofrece posibilidades para otras actividades comerciales, previa comprobación de la normativa y licencias correspondientes.",
+   "Contacta con Estrada & Asociados para más información o concertar una visita."
+  ],
+  "destacados": [
+   [
+    "bano",
+    "2 baños",
+    ""
+   ],
+   [
+    "m2",
+    "65 m²",
+    "Construidos"
+   ],
+   [
+    "planta",
+    "A pie de calle",
+    ""
+   ],
+   [
+    "sol",
+    "Luminoso",
+    ""
+   ],
+   [
+    "sol",
+    "Aire acondicionado",
+    ""
+   ],
+   [
+    "tienda",
+    "Escaparate",
+    ""
+   ]
+  ],
+  "zona_puntos": [],
+  "num_fotos": 11
+ },
+ {
+  "id": "401817",
+  "slug": "piso-calle-enric-morera-401817",
+  "ref": "ENRICMORERA//26",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 370000,
+  "m2_construidos": 103,
+  "m2_utiles": 88,
+  "parcela": null,
+  "habitaciones": 4,
+  "banos": 2,
+  "planta": "1ª",
+  "estado": "Bueno",
+  "ciudad": "El Prat de Llobregat",
+  "barrio": "Eixample",
+  "calle": "Calle Enric Morera",
+  "zona": "Eixample · El Prat de Llobregat",
+  "mapa_q": "Calle Enric Morera, El Prat de Llobregat",
+  "titulo": "Piso en Calle Enric Morera",
+  "h1": [
+   "Piso",
+   "en Eixample"
+  ],
+  "entradilla": "Estrada & Asociados presenta esta amplia vivienda situada en la calle Enric Morera, en el barrio del Eixample de El Prat de Llobregat.",
+  "parrafos": [
+   "Estrada & Asociados presenta esta amplia vivienda situada en la calle Enric Morera, en el barrio del Eixample de El Prat de Llobregat.",
+   "Con 103 m² construidos y 88 m² útiles, el piso se distribuye en 4 habitaciones y 2 baños, lo que lo convierte en una opción ideal para familias que necesitan espacio.",
+   "Se encuentra en una primera planta de un edificio con ascensor. Es una vivienda exterior, en buen estado de conservación y con balcón.",
+   "Su ubicación permite tener a mano comercios, colegios, servicios y transporte público.",
+   "Contacta con Estrada & Asociados para más información o concertar una visita."
+  ],
+  "destacados": [
+   [
+    "cama",
+    "4 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "2 baños",
+    ""
+   ],
+   [
+    "m2",
+    "103 m²",
+    "Construidos"
+   ],
+   [
+    "planta",
+    "Planta 1ª",
+    ""
+   ],
+   [
+    "planta",
+    "Ascensor",
+    ""
+   ],
+   [
+    "balcon",
+    "Balcón",
+    ""
+   ],
+   [
+    "sol",
+    "Exterior",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ],
+   [
+    "ok",
+    "Colegios",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 16
+ },
+ {
+  "id": "401816",
+  "slug": "atico-calle-pedraforca-401816",
+  "ref": "PEDRAFORCA//26",
+  "tipo": "Ático",
+  "residencial": true,
+  "precio": 195000,
+  "m2_construidos": 64,
+  "m2_utiles": 62,
+  "parcela": null,
+  "habitaciones": 3,
+  "banos": 1,
+  "planta": "4ª",
+  "estado": "Bueno",
+  "ciudad": "L'Hospitalet de Llobregat",
+  "barrio": "Florida",
+  "calle": "Calle Pedraforca",
+  "zona": "Florida · L'Hospitalet de Llobregat",
+  "mapa_q": "Calle Pedraforca, L'Hospitalet de Llobregat",
+  "titulo": "Ático en Calle Pedraforca",
+  "h1": [
+   "Ático",
+   "en Florida"
+  ],
+  "entradilla": "Vivienda de 64 m² construidos y 62 m² útiles, distribuida en 3 habitaciones, salón-comedor, cocina independiente y baño completo con plato de ducha.",
+  "parrafos": [
+   "Vivienda de 64 m² construidos y 62 m² útiles, distribuida en 3 habitaciones, salón-comedor, cocina independiente y baño completo con plato de ducha.",
+   "El piso dispone de suelos de parquet, buena entrada de luz natural, cocina equipada con muebles altos y bajos, encimera, placa de cocción y horno.",
+   "Ubicado en la calle del Pedraforca, en L’Hospitalet de Llobregat, cerca de comercios, supermercados, centros educativos, servicios y transporte público.",
+   "Características principales:",
+   "64 m² construidos y 62 m² útiles.",
+   "Exterior.",
+   "3 habitaciones.",
+   "Salón-comedor.",
+   "Cocina independiente.",
+   "1 baño con ducha.",
+   "Suelos de parquet.",
+   "Buen estado general.",
+   "Azotea comunitaria.",
+   "Contacta con Estrada & Asociados para más información o concertar una visita.",
+   "Disponemos de servicio de asesoramiento hipotecario y estudio de financiación gratuito."
+  ],
+  "destacados": [
+   [
+    "cama",
+    "3 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "1 baño",
+    ""
+   ],
+   [
+    "m2",
+    "64 m²",
+    "Construidos"
+   ],
+   [
+    "planta",
+    "Planta 4ª",
+    ""
+   ],
+   [
+    "sol",
+    "Exterior",
+    ""
+   ],
+   [
+    "sol",
+    "Luminoso",
+    ""
+   ],
+   [
+    "cocina",
+    "Cocina equipada",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ],
+   [
+    "arbol",
+    "Parques",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 10
+ },
+ {
+  "id": "401815",
+  "slug": "piso-calle-mino-401815",
+  "ref": "MIñO//26",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 239000,
+  "m2_construidos": 77,
+  "m2_utiles": 52,
+  "parcela": null,
+  "habitaciones": 2,
+  "banos": 1,
+  "planta": "1ª",
+  "estado": "Bueno",
+  "ciudad": "Segur de Calafell",
+  "barrio": "",
+  "calle": "Calle Miño",
+  "zona": "Segur de Calafell",
+  "mapa_q": "Calle Miño, Segur de Calafell",
+  "titulo": "Piso en Calle Miño",
+  "h1": [
+   "Piso",
+   "en Segur de Calafell"
+  ],
+  "entradilla": "Vivienda en Segur de Calafell, situada en tercera línea de mar y a solo 150 metros de la playa.",
+  "parrafos": [
+   "Vivienda en Segur de Calafell, situada en tercera línea de mar y a solo 150 metros de la playa. Una ubicación ideal para disfrutar del mar durante todo el año o tener una segunda residencia cerca de la costa.",
+   "Dispone de 50 m² útiles, distribuidos en salón-comedor con salida a terraza, cocina independiente, dos habitaciones y un baño completo con bañera. Se encuentra lista para entrar a vivir y cuenta con ascensor y plaza de parking, dos comodidades muy prácticas en la zona.",
+   "Una oportunidad para quienes buscan una vivienda funcional, bien ubicada y cerca de la playa. Ven a visitarla."
+  ],
+  "destacados": [
+   [
+    "cama",
+    "2 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "1 baño",
+    ""
+   ],
+   [
+    "m2",
+    "77 m²",
+    "Construidos"
+   ],
+   [
+    "planta",
+    "Planta 1ª",
+    ""
+   ],
+   [
+    "planta",
+    "Ascensor",
+    ""
+   ],
+   [
+    "balcon",
+    "Terraza",
+    ""
+   ],
+   [
+    "finca",
+    "Parking",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "sol",
+    "Playa",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 19
+ },
+ {
+  "id": "401812",
+  "slug": "piso-calle-collserola-401812",
+  "ref": "COLLSEROLA/26",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 185000,
+  "m2_construidos": 52,
+  "m2_utiles": 50,
+  "parcela": null,
+  "habitaciones": 3,
+  "banos": 1,
+  "planta": "2ª",
+  "estado": "Bueno",
+  "ciudad": "L'Hospitalet de Llobregat",
+  "barrio": "Florida",
+  "calle": "Calle Collserola",
+  "zona": "Florida · L'Hospitalet de Llobregat",
+  "mapa_q": "Calle Collserola, L'Hospitalet de Llobregat",
+  "titulo": "Piso en Calle Collserola",
+  "h1": [
+   "Piso",
+   "en Florida"
+  ],
+  "entradilla": "Desde Estrada & Asociados presentamos esta vivienda de 50 m², situada en el barrio de Pubilla Cases, en L’Hospitalet de Llobregat, a pocos metros de la estación de metro L5.",
+  "parrafos": [
+   "Desde Estrada & Asociados presentamos esta vivienda de 50 m², situada en el barrio de Pubilla Cases, en L’Hospitalet de Llobregat, a pocos metros de la estación de metro L5.",
+   "El piso se distribuye en 3 habitaciones, 1 baño completo, salón-comedor, cocina independiente y zona de lavadero. Cuenta con una distribución funcional que permite aprovechar bien los espacios y ofrece diferentes posibilidades para adaptarlo a tu gusto.",
+   "La finca dispone de escalera reformada, un valor añadido que mejora la imagen y el estado de las zonas comunes.",
+   "Su ubicación es uno de sus principales atractivos, con excelente conexión mediante transporte público y rodeado de supermercados, colegios, comercios, centros médicos y todos los servicios necesarios para el día a día.",
+   "Una buena oportunidad tanto para quienes buscan su primera vivienda como para quienes desean invertir en una zona bien comunicada.",
+   "¡Contacta con Estrada & Asociados y ven a visitarlo!",
+   "¿TIENES UNA VIVIENDA Y QUIERES CAMBIARLA POR ESTA?",
+   "En Estrada & Asociados aceptamos tu vivienda como parte de la operación. Ponte en contacto con nosotros y estudiaremos tu propuesta de forma personalizada y sin compromiso."
+  ],
+  "destacados": [
+   [
+    "cama",
+    "3 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "1 baño",
+    ""
+   ],
+   [
+    "m2",
+    "52 m²",
+    "Construidos"
+   ],
+   [
+    "planta",
+    "Planta 2ª",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "metro",
+    "Metro",
+    "En la zona"
+   ],
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ],
+   [
+    "ok",
+    "Colegios",
+    "En la zona"
+   ],
+   [
+    "ciudad",
+    "Bien comunicado",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 11
+ },
+ {
+  "id": "400609",
+  "slug": "casa-avenida-santa-maria-de-montserrat-400609",
+  "ref": "JLGHVLJGHVLJGV/26",
+  "tipo": "Casa",
+  "residencial": true,
+  "precio": 660000,
+  "m2_construidos": 616,
+  "m2_utiles": 450,
+  "parcela": 1000,
+  "habitaciones": 5,
+  "banos": 2,
+  "planta": "",
+  "estado": "Excelente",
+  "ciudad": "Segur de Calafell",
+  "barrio": "",
+  "calle": "Avenida Santa Maria de Montserrat",
+  "zona": "Segur de Calafell",
+  "mapa_q": "Avenida Santa Maria de Montserrat, Segur de Calafell",
+  "titulo": "Casa independiente con vistas al mar, piscina privada y pista de frontón en Segur de Dalt",
+  "h1": [
+   "Casa",
+   "en Segur de Calafell"
+  ],
+  "entradilla": "En la urbanización Segur de Dalt, en Calafell, encontramos esta casa independiente que destaca por su amplitud, sus vistas al mar y sus espacios exteriores.",
+  "parrafos": [
+   "En la urbanización Segur de Dalt, en Calafell, encontramos esta casa independiente que destaca por su amplitud, sus vistas al mar y sus espacios exteriores. Una vivienda para quienes buscan tranquilidad y espacio para disfrutar tanto del interior como de la vida al aire libre.",
+   "La propiedad se sitúa sobre una parcela esquinera de 1.022 m² y cuenta con 616 m² construidos según Catastro, que incluyen la vivienda y las distintas construcciones y espacios auxiliares de la finca. Sus terrazas, distribuidas en varios niveles, permiten disfrutar de las vistas y conectar las estancias con el exterior.",
+   "La zona de día dispone de un salón-comedor de más de 40 m², con espacio para diferenciar el ambiente de descanso y el comedor. La cocina office, de aproximadamente 26 m², ofrece amplitud para el uso diario y cuenta con salida a una gran terraza, perfecta para compartir comidas al aire libre. En este nivel también encontramos un aseo de cortesía.",
+   "La zona de descanso descrita se organiza en tres dormitorios dobles con armarios empotrados y salida a terraza. Uno de ellos dispone de baño en suite, y un segundo baño completo da servicio al resto de habitaciones.",
+   "En la parte superior, la buhardilla ofrece un espacio diáfano de más de 25 m², con posibilidades para habilitar un despacho, una sala de lectura o una zona de ocio. Desde aquí se accede a una terraza de aproximadamente 35 m² con vistas al entorno y al mar.",
+   "La planta baja reúne un amplio garaje sin columnas, con capacidad para varios vehículos, sala de máquinas, baño completo y una zona de estar con acceso a los exteriores.",
+   "El jardín, la piscina privada, la zona de barbacoa y la pista de frontón convierten el exterior en uno de los grandes atractivos de esta propiedad. Espacios para descansar, practicar deporte y organizar encuentros con familiares y amigos sin salir de casa.",
+   "Construida en 1993 y en buen estado de conservación, la vivienda dispone de calefacción individual, trastero y diferentes zonas de almacenamiento.",
+   "Situada en un entorno residencial tranquilo, a unos cinco minutos en coche del núcleo urbano y sus servicios, con acceso a la C-32 y conexión con Segur de Calafell y su estación de tren.",
+   "Contacta con Estrada & Asociados para ampliar la información y concertar una visita."
+  ],
+  "destacados": [
+   [
+    "cama",
+    "5 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "2 baños",
+    ""
+   ],
+   [
+    "m2",
+    "616 m²",
+    "Construidos"
+   ],
+   [
+    "arbol",
+    "1.000 m²",
+    "Parcela"
+   ],
+   [
+    "balcon",
+    "Terraza",
+    ""
+   ],
+   [
+    "finca",
+    "Parking",
+    ""
+   ],
+   [
+    "m2",
+    "Trastero",
+    ""
+   ],
+   [
+    "arbol",
+    "Piscina",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "metro",
+    "Tren",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 48
+ },
+ {
+  "id": "400180",
+  "slug": "piso-calle-de-pere-galvany-400180",
+  "ref": "PEREGALVANY//26",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 79000,
+  "m2_construidos": 20,
+  "m2_utiles": 19,
+  "parcela": null,
+  "habitaciones": 1,
+  "banos": 1,
+  "planta": "",
+  "estado": "",
+  "ciudad": "Esplugues de Llobregat",
+  "barrio": "Can Vidalet",
+  "calle": "Calle de Pere Galvany",
+  "zona": "Can Vidalet · Esplugues de Llobregat",
+  "mapa_q": "Calle de Pere Galvany, Esplugues de Llobregat",
+  "titulo": "¡Descubre tu próximo hogar! Loft moderno y funcional en primera planta",
+  "h1": [
+   "Piso",
+   "en Can Vidalet"
+  ],
+  "entradilla": "Te presentamos un encantador piso tipo loft de 20 m² construidos (19 m² útiles) ubicado en una zona privilegiada, a tan solo 1 minuto a pie de la estación de metro Can Vidalet.",
+  "parrafos": [
+   "Te presentamos un encantador piso tipo loft de 20 m² construidos (19 m² útiles) ubicado en una zona privilegiada, a tan solo 1 minuto a pie de la estación de metro Can Vidalet. Este inmueble es perfecto para quien busca una vivienda compacta, funcional y bien comunicada en la ciudad.",
+   "El piso cuenta con una distribución inteligente que maximiza el espacio: una amplia estancia tipo loft que se convierte en tu zona de estar y descanso, un baño completo y una cocina independiente totalmente equipada. Con 1 dormitorio bien definido, tendrás todo lo necesario para vivir con comodidad sin renunciar a la practicidad.",
+   "Se trata de una segunda mano en buen estado, completamente lista para entrar a vivir. La propiedad ha pasado la ITE correctamente, garantizando que todo está en regla. Ubicado en primera planta sin ascensor, es un espacio íntimo y acogedor que aprovecha al máximo cada rincón. La proximidad inmediata al transporte público lo convierte en una opción ideal para profesionales jóvenes, estudiantes o inversores que buscan rentabilidad.",
+   "No esperes más, ¡esta es tu oportunidad de vivir en una zona bien conectada con un inmueble funcional y accesible!"
+  ],
+  "destacados": [
+   [
+    "cama",
+    "1 habitación",
+    ""
+   ],
+   [
+    "bano",
+    "1 baño",
+    ""
+   ],
+   [
+    "m2",
+    "20 m²",
+    "Construidos"
+   ],
+   [
+    "cocina",
+    "Cocina equipada",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "metro",
+    "Metro",
+    "En la zona"
+   ],
+   [
+    "ciudad",
+    "Bien comunicado",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 8
+ },
+ {
+  "id": "400177",
+  "slug": "local-comercial-calle-de-santiago-ramon-y-cajal-400177",
+  "ref": "SR//26",
+  "tipo": "Local comercial",
+  "residencial": false,
+  "precio": 150000,
+  "m2_construidos": 80,
+  "m2_utiles": 79,
+  "parcela": null,
+  "habitaciones": 0,
+  "banos": 0,
+  "planta": "",
+  "estado": "",
+  "ciudad": "L'Hospitalet de Llobregat",
+  "barrio": "Santa Eulàlia",
+  "calle": "Calle de Santiago Ramon y Cajal",
+  "zona": "Santa Eulàlia · L'Hospitalet de Llobregat",
+  "mapa_q": "Calle de Santiago Ramon y Cajal, L'Hospitalet de Llobregat",
+  "titulo": "Local comercial en Calle de Santiago Ramon y Cajal",
+  "h1": [
+   "Local comercial",
+   "en Santa Eulàlia"
+  ],
+  "entradilla": "Local comercial de 80 m² construidos y 77 m² útiles, situado en Santa Eulàlia.",
+  "parrafos": [
+   "Local comercial de 80 m² construidos y 77 m² útiles, situado en Santa Eulàlia. El espacio es diáfano, está recién reformado y se entrega a estrenar, lo que permite adaptarlo con facilidad a diferentes tipos de actividad.",
+   "Dispone de dos entradas independientes, una característica que aporta mayor versatilidad para organizar el acceso, la atención al público o la distribución interior.",
+   "El local cuenta con buena iluminación, doble sistema de aire acondicionado, salida de humos y un baño completo con ducha.",
+   "Distribución y equipamiento",
+   "80 m² construidos",
+   "77 m² útiles",
+   "Espacio diáfano",
+   "Recién reformado y a estrenar",
+   "Dos entradas independientes",
+   "Doble aire acondicionado",
+   "Salida de humos",
+   "Buena iluminación",
+   "Baño completo con ducha",
+   "El entorno",
+   "Ubicado en Santa Eulàlia, una zona consolidada de L’Hospitalet de Llobregat con actividad comercial, servicios y buenas conexiones de transporte público. Su entorno urbano y la cercanía a Barcelona lo convierten en una opción interesante para desarrollar distintos proyectos profesionales o comerciales.",
+   "Financiación a medida",
+   "Disponemos de opciones de financiación adaptadas a las necesidades de cada comprador. Nuestro equipo de asesores puede ayudarte a estudiar las distintas alternativas disponibles y acompañarte durante el proceso.",
+   "Preguntas frecuentes",
+   "¿El local necesita reforma?",
+   "No. El local está recién reformado y se entrega a estrenar.",
+   "¿Dispone de salida de humos?",
+   "Sí. Cuenta con salida de humos, lo que amplía las posibilidades de uso según la actividad y la normativa aplicable.",
+   "¿Tiene acceso independiente?",
+   "Sí. Dispone de dos entradas, lo que facilita una distribución más flexible del espacio."
+  ],
+  "destacados": [
+   [
+    "m2",
+    "80 m²",
+    "Construidos"
+   ],
+   [
+    "sol",
+    "Aire acondicionado",
+    ""
+   ],
+   [
+    "cocina",
+    "Salida de humos",
+    ""
+   ]
+  ],
+  "zona_puntos": [],
+  "num_fotos": 15
+ },
+ {
+  "id": "400175",
+  "slug": "piso-calle-de-graner-400175",
+  "ref": "GRANER//26",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 267000,
+  "m2_construidos": 75,
+  "m2_utiles": 74,
+  "parcela": null,
+  "habitaciones": 3,
+  "banos": 1,
+  "planta": "",
+  "estado": "",
+  "ciudad": "L'Hospitalet de Llobregat",
+  "barrio": "Collblanc",
+  "calle": "Calle de Graner",
+  "zona": "Collblanc · L'Hospitalet de Llobregat",
+  "mapa_q": "Calle de Graner, L'Hospitalet de Llobregat",
+  "titulo": "Piso en Calle de Graner",
+  "h1": [
+   "Piso",
+   "en Collblanc"
+  ],
+  "entradilla": "Estrada y Asociados presenta esta vivienda de 75 m² con una magnífica terraza privada de 25 m², situada en el barrio de Collblanc.",
+  "parrafos": [
+   "Estrada y Asociados presenta esta vivienda de 75 m² con una magnífica terraza privada de 25 m², situada en el barrio de Collblanc.",
+   "La vivienda dispone de tres habitaciones dobles y se encuentra totalmente reformada y lista para entrar a vivir. Uno de sus principales atractivos es su acceso completamente independiente: desde la puerta de la calle, tanto la entrada como la escalera forman parte exclusivamente de la propiedad, ofreciendo una privacidad y una sensación de casa independiente poco habituales en la zona.",
+   "La terraza, amplia y soleada, proporciona un agradable espacio exterior con múltiples posibilidades: zona de descanso, comedor al aire libre, espacio para plantas o área de ocio.",
+   "Una vivienda práctica y acogedora, ideal para familias o para quienes buscan tres dormitorios amplios, entrada propia y un gran espacio exterior sin necesidad de realizar reformas.",
+   "La vivienda cuenta con:",
+   "75 m² de superficie",
+   "Terraza privada de 25 m²",
+   "Tres habitaciones dobles",
+   "Entrada y escalera independientes",
+   "Vivienda totalmente reformada",
+   "Lista para entrar a vivir",
+   "Ubicación",
+   "Collblanc es un barrio consolidado de L’Hospitalet de Llobregat, situado junto a Barcelona y muy próximo a la zona de Les Corts. Destaca por su ambiente urbano y su amplia oferta de comercios de proximidad, supermercados, mercado, centros educativos, instalaciones deportivas, restauración y servicios para el día a día.",
+   "La zona está especialmente bien comunicada mediante transporte público. La estación de Collblanc conecta con las líneas de metro L5, L9 Sud y L10 Sud, facilitando los desplazamientos hacia el centro de Barcelona, la Zona Universitària, la Fira y el aeropuerto. También dispone de diferentes líneas de autobús y buenos accesos a las principales vías de entrada y salida de la ciudad. Información de TMB",
+   "Una excelente oportunidad para vivir en una zona dinámica, bien comunicada y con todos los servicios al alcance."
+  ],
+  "destacados": [
+   [
+    "cama",
+    "3 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "1 baño",
+    ""
+   ],
+   [
+    "m2",
+    "75 m²",
+    "Construidos"
+   ],
+   [
+    "balcon",
+    "Terraza",
+    ""
+   ],
+   [
+    "ok",
+    "Reformado",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "metro",
+    "Metro",
+    "En la zona"
+   ],
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ],
+   [
+    "ciudad",
+    "Bien comunicado",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 15
+ },
+ {
+  "id": "400171",
+  "slug": "piso-calle-santa-coloma-400171",
+  "ref": "ISAACÁLBENIZ//26",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 200000,
+  "m2_construidos": 75,
+  "m2_utiles": 74,
+  "parcela": null,
+  "habitaciones": 3,
+  "banos": 1,
+  "planta": "",
+  "estado": "",
+  "ciudad": "Santa Coloma de Gramenet",
+  "barrio": "Can Franquesa",
+  "calle": "Calle Santa Coloma",
+  "zona": "Can Franquesa · Santa Coloma de Gramenet",
+  "mapa_q": "Calle Santa Coloma, Santa Coloma de Gramenet",
+  "titulo": "Piso en Calle Santa Coloma",
+  "h1": [
+   "Piso",
+   "en Can Franquesa"
+  ],
+  "entradilla": "Vivienda en planta baja situada en Santa Coloma de Gramenet, con una superficie aproximada de 70 m² útiles y una distribución práctica para el día a día.",
+  "parrafos": [
+   "Vivienda en planta baja situada en Santa Coloma de Gramenet, con una superficie aproximada de 70 m² útiles y una distribución práctica para el día a día.",
+   "La vivienda dispone de 3 habitaciones, salón-comedor, cocina y 1 baño, ofreciendo espacios bien diferenciados y versátiles para adaptarse a distintas necesidades familiares.",
+   "Características principales",
+   "Precio: 220.000 €",
+   "Planta baja",
+   "Aproximadamente 70 m² útiles",
+   "3 habitaciones",
+   "1 baño",
+   "Salón-comedor",
+   "Cocina independiente",
+   "Distribución funcional",
+   "Espacios versátiles",
+   "Sus tres habitaciones permiten destinar cada estancia según las necesidades de sus futuros propietarios, ya sea como dormitorios, despacho, vestidor o habitación de invitados.",
+   "El salón-comedor ofrece un espacio cómodo para la vida diaria, mientras que la cocina independiente aporta una distribución práctica y diferenciada.",
+   "Ubicación: Santa Coloma de Gramenet",
+   "La vivienda se encuentra en un entorno urbano consolidado, con acceso a comercios, servicios, centros educativos, transporte público y todo lo necesario para el día a día.",
+   "Opciones de financiación a medida",
+   "Preguntas frecuentes",
+   "¿Cuántas habitaciones tiene la vivienda?",
+   "Dispone de 3 habitaciones, además de salón-comedor, cocina y un baño.",
+   "¿Está situada a pie de calle?",
+   "Sí, se trata de una vivienda ubicada en planta baja.",
+   "¿Se puede concertar una visita?",
+   "Sí. Contacta con nosotros para solicitar más información y organizar una visita."
+  ],
+  "destacados": [
+   [
+    "cama",
+    "3 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "1 baño",
+    ""
+   ],
+   [
+    "m2",
+    "75 m²",
+    "Construidos"
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 24
+ },
+ {
+  "id": "400170",
+  "slug": "piso-calle-d-isaac-albeniz-400170",
+  "ref": "ISAACALBéNIZ//26",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 279000,
+  "m2_construidos": 94,
+  "m2_utiles": 93,
+  "parcela": null,
+  "habitaciones": 3,
+  "banos": 2,
+  "planta": "",
+  "estado": "",
+  "ciudad": "El Vendrell",
+  "barrio": "Sant Salvador",
+  "calle": "Calle d'Isaac Albéniz",
+  "zona": "Sant Salvador · El Vendrell",
+  "mapa_q": "Calle d'Isaac Albéniz, El Vendrell",
+  "titulo": "Piso de 3 habitaciones con terraza y parking incluido junto al mar",
+  "h1": [
+   "Piso",
+   "en Sant Salvador"
+  ],
+  "entradilla": "Vivienda de 94 m² situada a pocos pasos del mar, en una zona residencial consolidada y muy demandada.",
+  "parrafos": [
+   "Vivienda de 94 m² situada a pocos pasos del mar, en una zona residencial consolidada y muy demandada. La propiedad dispone de tres habitaciones, salón-comedor con salida a terraza, cocina equipada, dos baños y plaza de aparcamiento incluida en el precio.",
+   "Características principales",
+   "94 m²",
+   "3 habitaciones",
+   "Salón-comedor amplio y luminoso",
+   "Terraza privada",
+   "Cocina completamente equipada",
+   "2 baños",
+   "Sistema de climatización",
+   "Buena entrada de luz natural",
+   "Distribución funcional",
+   "Acabados de calidad",
+   "Plaza de aparcamiento incluida",
+   "Ubicación próxima al mar",
+   "Distribución de la vivienda",
+   "El salón-comedor constituye la estancia principal de la vivienda y ofrece un espacio amplio para diferenciar una zona de descanso y otra de comedor. Desde esta estancia se accede directamente a la terraza privada, aportando luz natural y un espacio exterior útil para disfrutar durante gran parte del año.",
+   "La cocina se encuentra completamente equipada y cuenta con una distribución práctica para el uso diario, con superficie de trabajo y capacidad de almacenamiento.",
+   "La vivienda dispone de tres habitaciones que pueden destinarse a dormitorios, despacho, vestidor o habitación de invitados, en función de las necesidades del comprador.",
+   "Los dos baños aportan comodidad y funcionalidad, especialmente para familias o para quienes buscan una vivienda con una distribución más completa.",
+   "El sistema de climatización permite mantener una temperatura confortable durante todo el año.",
+   "Una vivienda junto al mar",
+   "La propiedad se encuentra en una ubicación privilegiada, a pocos pasos de la costa y en un entorno adecuado tanto para residencia habitual como para segunda residencia.",
+   "La proximidad al mar permite disfrutar de paseos, actividades al aire libre y del estilo de vida mediterráneo, manteniendo al mismo tiempo acceso a comercios, restauración, servicios y transporte.",
+   "La plaza de aparcamiento está incluida en el precio, una característica especialmente valorada en zonas próximas al litoral.",
+   "Opciones de financiación a medida",
+   "Preguntas frecuentes",
+   "¿La vivienda dispone de terraza?",
+   "Sí, el salón-comedor tiene acceso directo a una terraza privada.",
+   "¿La plaza de aparcamiento está incluida?",
+   "Sí, la plaza de aparcamiento está incluida en el precio publicado.",
+   "¿Dispone de climatización?",
+   "Sí, la vivienda cuenta con sistema de climatización.",
+   "¿La cocina está equipada?",
+   "Sí, la cocina se entrega completamente equipada.",
+   "¿Es adecuada como vivienda habitual?",
+   "Sí, por su superficie, distribución, número de habitaciones y ubicación, resulta adecuada tanto como residencia habitual como segunda residencia."
+  ],
+  "destacados": [
+   [
+    "cama",
+    "3 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "2 baños",
+    ""
+   ],
+   [
+    "m2",
+    "94 m²",
+    "Construidos"
+   ],
+   [
+    "balcon",
+    "Terraza",
+    ""
+   ],
+   [
+    "sol",
+    "Luminoso",
+    ""
+   ],
+   [
+    "finca",
+    "Parking",
+    ""
+   ],
+   [
+    "sol",
+    "Aire acondicionado",
+    ""
+   ],
+   [
+    "cocina",
+    "Cocina equipada",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 10
+ },
+ {
+  "id": "400169",
+  "slug": "local-comercial-paseo-de-colom-400169",
+  "ref": "COLOM/26",
+  "tipo": "Local comercial",
+  "residencial": false,
+  "precio": 89000,
+  "m2_construidos": 55,
+  "m2_utiles": 54,
+  "parcela": null,
+  "habitaciones": 0,
+  "banos": 0,
+  "planta": "",
+  "estado": "",
+  "ciudad": "Barcelona",
+  "barrio": "Barri Gòtic",
+  "calle": "Paseo de Colom",
+  "zona": "Barri Gòtic · Barcelona",
+  "mapa_q": "Paseo de Colom, Barcelona",
+  "titulo": "Local reformado en sótano de 55 m² en finca de 1900",
+  "h1": [
+   "Local comercial",
+   "en Barri Gòtic"
+  ],
+  "entradilla": "Local en planta sótano, completamente reformado, con 55 m² construidos y aproximadamente 50 m² útiles.",
+  "parrafos": [
+   "Local en planta sótano, completamente reformado, con 55 m² construidos y aproximadamente 50 m² útiles. Se trata de un espacio interior con una distribución abierta y funcional, pensado para aprovechar al máximo la superficie disponible.",
+   "Características del inmueble",
+   "El local cuenta con una amplia zona diáfana organizada en distintos ambientes. La reforma combina tonos claros con suelo efecto madera e iluminación mediante focos empotrados, creando un espacio cuidado y actual.",
+   "Dispone de zona de cocina equipada con mobiliario, encimera, fregadero y campana extractora, además de espacio para mesa. También cuenta con baño independiente con plato de ducha y diferentes soluciones de almacenaje mediante armarios.",
+   "Actualmente el espacio está acondicionado con distintas zonas de uso, lo que permite adaptarlo a diferentes necesidades profesionales, de almacenamiento, estudio o uso privado, siempre de acuerdo con la normativa aplicable.",
+   "Datos principales:",
+   "55 m² construidos",
+   "50 m² útiles aproximadamente",
+   "Planta sótano",
+   "Interior",
+   "Reformado",
+   "Espacio principalmente diáfano",
+   "Zona de cocina",
+   "Baño con ducha",
+   "Armarios y zonas de almacenaje",
+   "Iluminación empotrada",
+   "Finca construida en 1900",
+   "La finca y el entorno",
+   "El inmueble se encuentra dentro de una finca de 1900, conservando el carácter propio de los edificios de esta época. Al tratarse de un local interior en planta sótano, resulta especialmente interesante para quien priorice privacidad y un espacio ya acondicionado frente a la necesidad de exposición comercial a pie de calle.",
+   "Financiación a medida",
+   "Si necesitas financiación para la compra, podemos estudiar tu situación de forma personalizada y orientarte sobre las distintas alternativas disponibles, sin compromiso.",
+   "Preguntas frecuentes",
+   "¿El local está reformado?",
+   "Sí. El espacio se encuentra reformado y acondicionado, incluyendo zona de cocina, baño con ducha, pavimentos, iluminación y mobiliario de almacenaje.",
+   "¿Es un local exterior?",
+   "No. Se trata de un inmueble interior situado en planta sótano.",
+   "¿Puede utilizarse como vivienda?",
+   "El inmueble se comercializa como local. Cualquier cambio de uso o utilización diferente deberá cumplir la normativa urbanística vigente y contar, cuando corresponda, con las autorizaciones y licencias necesarias."
+  ],
+  "destacados": [
+   [
+    "m2",
+    "55 m²",
+    "Construidos"
+   ],
+   [
+    "ok",
+    "Reformado",
+    ""
+   ],
+   [
+    "cocina",
+    "Cocina equipada",
+    ""
+   ]
+  ],
+  "zona_puntos": [],
+  "num_fotos": 13
+ },
+ {
+  "id": "400168",
+  "slug": "piso-calle-de-bonaventura-carles-aribau-400168",
+  "ref": "BONAVENTURA//26",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 390000,
+  "m2_construidos": 87,
+  "m2_utiles": 86,
+  "parcela": null,
+  "habitaciones": 3,
+  "banos": 2,
+  "planta": "",
+  "estado": "",
+  "ciudad": "Calafell",
+  "barrio": "Calafell Residencial",
+  "calle": "Calle de Bonaventura Carles Aribau",
+  "zona": "Calafell Residencial · Calafell",
+  "mapa_q": "Calle de Bonaventura Carles Aribau, Calafell",
+  "titulo": "Piso en Calle de Bonaventura Carles Aribau",
+  "h1": [
+   "Piso",
+   "en Calafell Residencial"
+  ],
+  "entradilla": "Vivir frente al mar cambia la forma de disfrutar de casa.",
+  "parrafos": [
+   "Vivir frente al mar cambia la forma de disfrutar de casa. Esta vivienda de 87 m² construidos, situada en una tercera planta exterior con ascensor, se encuentra en primera línea de mar en la zona de Mas Mel, Calafell, con vistas abiertas al Mediterráneo y espacios exteriores desde los que aprovechar al máximo su privilegiada ubicación.",
+   "La propiedad cuenta con 3 habitaciones, 2 baños, terrazas con vistas al mar, piscina comunitaria y plaza de garaje incluida en el precio, una combinación especialmente interesante tanto para residencia habitual como para disfrutar de largas temporadas junto a la costa.",
+   "Distribución",
+   "El salón-comedor, de aproximadamente 26 m², ofrece un espacio amplio y luminoso para crear diferentes ambientes de descanso y comedor.",
+   "La vivienda dispone de cocina independiente, práctica para el día a día y separada de la zona principal de estar.",
+   "La zona de descanso está formada por tres dormitorios, uno doble y dos individuales. Esta distribución permite adaptar fácilmente las habitaciones como dormitorios infantiles, despacho, habitación de invitados o espacio de trabajo.",
+   "Cuenta además con dos baños completos, facilitando la comodidad diaria de una familia o de quienes reciben visitas con frecuencia.",
+   "Terrazas y vistas al mar",
+   "Uno de los principales atractivos de la vivienda son sus terrazas con vistas panorámicas al Mediterráneo.",
+   "Un espacio pensado para desayunar frente al mar, relajarse al final del día o simplemente disfrutar de la luz y del entorno marítimo desde casa.",
+   "Su posición en primera línea permite mantener una conexión directa con el paseo marítimo y la playa.",
+   "Características de la vivienda",
+   "87 m² construidos y 74 m² útiles.",
+   "3 dormitorios.",
+   "2 baños completos.",
+   "Salón-comedor de aproximadamente 26 m².",
+   "Cocina independiente.",
+   "Tercera planta exterior.",
+   "Ascensor.",
+   "Terrazas con vistas al mar.",
+   "Carpintería de madera.",
+   "Suelos de gres.",
+   "Plaza de garaje incluida en el precio.",
+   "Piscina comunitaria.",
+   "Zona ajardinada comunitaria.",
+   "Edificio construido en 1990.",
+   "Vivienda en buen estado de conservación.",
+   "Acceso exterior adaptado para personas con movilidad reducida.",
+   "Mas Mel, Calafell",
+   "La vivienda se encuentra en Mas Mel, una zona residencial de Calafell especialmente apreciada por su cercanía directa a la playa y por combinar ambiente costero con servicios para el día a día.",
+   "En los alrededores se pueden encontrar comercios, restauración, zonas de ocio y diferentes servicios, además del paseo marítimo y amplias zonas de playa.",
+   "Calafell cuenta también con buenas conexiones por carretera con otros municipios de la Costa Daurada y con el área metropolitana de Barcelona, lo que permite utilizar la vivienda tanto como residencia habitual como segunda residencia.",
+   "Financiación a medida",
+   "Si necesitas financiación para la compra, nuestro equipo de asesores puede estudiar tu situación de forma personalizada y ayudarte a valorar diferentes alternativas hipotecarias según tu perfil y necesidades.",
+   "Preguntas frecuentes",
+   "¿La plaza de garaje está incluida en el precio?",
+   "Sí. La vivienda dispone de plaza de garaje incluida en el precio anunciado.",
+   "¿La vivienda tiene vistas directas al mar?",
+   "Sí. Se encuentra en primera línea y dispone de terrazas con vistas panorámicas al Mediterráneo.",
+   "¿La comunidad dispone de piscina?",
+   "Sí. El residencial cuenta con piscina y zona ajardinada comunitaria, espacios especialmente agradables durante los meses de primavera y verano.",
+   "Una vivienda especialmente interesante para quienes buscan mar, terraza, piscina y aparcamiento en una misma propiedad, con la playa prácticamente delante de casa."
+  ],
+  "destacados": [
+   [
+    "cama",
+    "3 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "2 baños",
+    ""
+   ],
+   [
+    "m2",
+    "87 m²",
+    "Construidos"
+   ],
+   [
+    "planta",
+    "Ascensor",
+    ""
+   ],
+   [
+    "balcon",
+    "Terraza",
+    ""
+   ],
+   [
+    "sol",
+    "Exterior",
+    ""
+   ],
+   [
+    "sol",
+    "Luminoso",
+    ""
+   ],
+   [
+    "finca",
+    "Parking",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "sol",
+    "Playa",
+    "En la zona"
+   ],
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 15
+ },
+ {
+  "id": "400165",
+  "slug": "piso-calle-dels-naranjos-400165",
+  "ref": "NARANJOS//26",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 119000,
+  "m2_construidos": 55,
+  "m2_utiles": 54,
+  "parcela": null,
+  "habitaciones": 2,
+  "banos": 1,
+  "planta": "",
+  "estado": "",
+  "ciudad": "L'Hospitalet de Llobregat",
+  "barrio": "Pubilla Cases",
+  "calle": "Calle dels Naranjos",
+  "zona": "Pubilla Cases · L'Hospitalet de Llobregat",
+  "mapa_q": "Calle dels Naranjos, L'Hospitalet de Llobregat",
+  "titulo": "Local de 55 m² + altillo en calle Naranjos",
+  "h1": [
+   "Piso",
+   "en Pubilla Cases"
+  ],
+  "entradilla": "Se vende local de aproximadamente 55 m², más un altillo de unos 8 m² adicionales, situado en Calle Naranjos, bajos.",
+  "parrafos": [
+   "Se vende local de aproximadamente 55 m², más un altillo de unos 8 m² adicionales, situado en Calle Naranjos, bajos.",
+   "El inmueble dispone de acceso a través del vestíbulo de la finca y actualmente se encuentra distribuido y acondicionado tal y como puede apreciarse en las fotografías.",
+   "Una opción interesante tanto para uso propio como para inversión, con una superficie total muy aprovechable gracias al espacio adicional del altillo.",
+   "Para más información o para concertar una visita, contacte con nosotros."
+  ],
+  "destacados": [
+   [
+    "cama",
+    "2 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "1 baño",
+    ""
+   ],
+   [
+    "m2",
+    "55 m²",
+    "Construidos"
+   ],
+   [
+    "m2",
+    "Altillo",
+    ""
+   ]
+  ],
+  "zona_puntos": [],
+  "num_fotos": 8
+ },
+ {
+  "id": "400163",
+  "slug": "piso-carretera-de-collblanc-400163",
+  "ref": "0809//26",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 192000,
+  "m2_construidos": 64,
+  "m2_utiles": 63,
+  "parcela": null,
+  "habitaciones": 2,
+  "banos": 1,
+  "planta": "",
+  "estado": "",
+  "ciudad": "L'Hospitalet de Llobregat",
+  "barrio": "Pubilla Cases",
+  "calle": "Carretera de Collblanc",
+  "zona": "Pubilla Cases · L'Hospitalet de Llobregat",
+  "mapa_q": "Carretera de Collblanc, L'Hospitalet de Llobregat",
+  "titulo": "Piso en Carretera de Collblanc",
+  "h1": [
+   "Piso",
+   "en Pubilla Cases"
+  ],
+  "entradilla": "Vivienda reformada en planta baja, situada en la calle Antiga Travessera, en Pubilla Cases.",
+  "parrafos": [
+   "Vivienda reformada en planta baja, situada en la calle Antiga Travessera, en Pubilla Cases. Una opción práctica para quienes buscan un piso listo para entrar a vivir, con espacios bien aprovechados y buenas conexiones con Barcelona y el resto de L’Hospitalet.",
+   "El inmueble dispone de 64 m² construidos y 58 m² útiles, distribuidos en dos habitaciones, salón, cocina equipada y un baño completamente reformado.",
+   "La vivienda es exterior y cuenta con orientación norte, sur y este, lo que favorece la entrada de luz natural en distintos momentos del día.",
+   "La cocina se entrega equipada y el piso está completamente amueblado, facilitando una entrada inmediata sin necesidad de realizar grandes inversiones iniciales en mobiliario.",
+   "Para mejorar el confort durante todo el año, dispone de aire acondicionado y calefacción individual de gas natural.",
+   "Uno de los puntos más prácticos de la vivienda es su capacidad de almacenamiento. Además de los armarios empotrados, cuenta con dos altillos de buenas dimensiones, uno situado en una de las habitaciones y otro en el pasillo, que permiten mantener la casa organizada sin restar espacio útil a las estancias.",
+   "El edificio, construido en 1958, dispone de ascensor.",
+   "Características principales",
+   "64 m² construidos",
+   "58 m² útiles",
+   "2 habitaciones",
+   "1 baño reformado",
+   "Cocina equipada",
+   "Vivienda reformada",
+   "Se entrega amueblada",
+   "Armarios empotrados",
+   "2 altillos de almacenamiento",
+   "Aire acondicionado",
+   "Calefacción individual de gas natural",
+   "Orientación norte, sur y este",
+   "Bajo exterior",
+   "Edificio con ascensor",
+   "Finca construida en 1958",
+   "Vivir en Pubilla Cases",
+   "La vivienda se encuentra en una zona consolidada de Pubilla Cases, en L’Hospitalet de Llobregat, con una amplia oferta de comercios, supermercados, centros educativos y servicios para el día a día.",
+   "La ubicación permite desplazarse con facilidad gracias a la proximidad de diferentes opciones de metro, tranvía y autobús. Además, se encuentra cerca del Centro Comercial Finestrelles, ampliando las alternativas de compras, restauración y ocio.",
+   "Su cercanía con Barcelona y las buenas comunicaciones de la zona hacen que sea una ubicación especialmente práctica para quienes necesitan moverse habitualmente por el área metropolitana.",
+   "Opciones de financiación",
+   "Analizamos cada caso individualmente para buscar una financiación adaptada al perfil y necesidades de cada comprador.",
+   "Preguntas frecuentes",
+   "¿La vivienda necesita reforma?",
+   "No. El piso se encuentra reformado y preparado para entrar a vivir.",
+   "¿Se entrega amueblado?",
+   "Sí. La vivienda se entrega completamente amueblada y con la cocina equipada.",
+   "¿Dispone de calefacción y aire acondicionado?",
+   "Sí. Cuenta con calefacción individual de gas natural y aire acondicionado para mejorar el confort durante todo el año."
+  ],
+  "destacados": [
+   [
+    "cama",
+    "2 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "1 baño",
+    ""
+   ],
+   [
+    "m2",
+    "64 m²",
+    "Construidos"
+   ],
+   [
+    "planta",
+    "Ascensor",
+    ""
+   ],
+   [
+    "sol",
+    "Exterior",
+    ""
+   ],
+   [
+    "sol",
+    "Luminoso",
+    ""
+   ],
+   [
+    "sol",
+    "Calefacción",
+    ""
+   ],
+   [
+    "sol",
+    "Aire acondicionado",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "metro",
+    "Metro",
+    "En la zona"
+   ],
+   [
+    "metro",
+    "Tranvía",
+    "En la zona"
+   ],
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ],
+   [
+    "ciudad",
+    "Bien comunicado",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 17
+ },
+ {
+  "id": "400160",
+  "slug": "piso-plaza-cubilot-400160",
+  "ref": "PLAZACUBILOT//26",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 370000,
+  "m2_construidos": 117,
+  "m2_utiles": 116,
+  "parcela": null,
+  "habitaciones": 3,
+  "banos": 2,
+  "planta": "",
+  "estado": "",
+  "ciudad": "Vilanova i la Geltrú",
+  "barrio": "La Geltrú",
+  "calle": "Plaza Cubilot",
+  "zona": "La Geltrú · Vilanova i la Geltrú",
+  "mapa_q": "Plaza Cubilot, Vilanova i la Geltrú",
+  "titulo": "Piso en Venta - Centre, Vilanova i la Geltrú",
+  "h1": [
+   "Piso",
+   "en La Geltrú"
+  ],
+  "entradilla": "¡Descubre tu nuevo hogar en el corazón de Vilanova i la Geltrú! Te presentamos este magnífico piso de 117 m² construidos (100 m² útiles) ubicado en la tercera planta con ascensor directo.",
+  "parrafos": [
+   "¡Descubre tu nuevo hogar en el corazón de Vilanova i la Geltrú! Te presentamos este magnífico piso de 117 m² construidos (100 m² útiles) ubicado en la tercera planta con ascensor directo. Este inmueble, construido en 2002 y en perfecto estado de conservación, está completamente listo para que entres a vivir sin realizar ninguna obra.",
+   "La distribución es ideal para familias: cuenta con 3 dormitorios luminosos, siendo uno de ellos suite con baño privado, más un segundo baño completo adicional. Los amplios armarios empotrados te ofrecen soluciones de almacenaje en todas las estancias.",
+   "Disfruta del exterior con una terraza de 8 m² y un balcón adicional, perfectos para relajarte o tomar el aire. El piso está orientado hacia un patio de manzana muy amplio, lo que proporciona tranquilidad y privacidad. Además, incluye una plaza de garaje en el precio, facilitando tu día a día.",
+   "En cuanto a confort climático, dispone de calefacción por gas natural y aire acondicionado, garantizando tu bienestar en cualquier época del año. La bomba de frío/calor complementa el sistema de climatización.",
+   "Ubicado en el Centre de Vilanova i la Geltrú, tendrás acceso a todos los servicios, comercios y transportes a tu alcance."
+  ],
+  "destacados": [
+   [
+    "cama",
+    "3 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "2 baños",
+    ""
+   ],
+   [
+    "m2",
+    "117 m²",
+    "Construidos"
+   ],
+   [
+    "planta",
+    "Ascensor",
+    ""
+   ],
+   [
+    "balcon",
+    "Terraza",
+    ""
+   ],
+   [
+    "balcon",
+    "Balcón",
+    ""
+   ],
+   [
+    "sol",
+    "Luminoso",
+    ""
+   ],
+   [
+    "finca",
+    "Parking",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 18
+ },
+ {
+  "id": "400159",
+  "slug": "piso-calle-miguel-pedrola-i-alegre-400159",
+  "ref": "PEDROLAIALEGRE//26",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 369000,
+  "m2_construidos": 65,
+  "m2_utiles": 64,
+  "parcela": null,
+  "habitaciones": 3,
+  "banos": 1,
+  "planta": "",
+  "estado": "",
+  "ciudad": "Barcelona",
+  "barrio": "La Barceloneta",
+  "calle": "Calle Miguel Pedrola i Alegre",
+  "zona": "La Barceloneta · Barcelona",
+  "mapa_q": "Calle Miguel Pedrola i Alegre, Barcelona",
+  "titulo": "Piso en Calle Miguel Pedrola i Alegre",
+  "h1": [
+   "Piso",
+   "en La Barceloneta"
+  ],
+  "entradilla": "Ubicado en el encantador barrio de la Barceloneta, este piso de 65 m² en la tercera planta exterior con ascensor, ofrece una experiencia de vida única en una de las zonas más…",
+  "parrafos": [
+   "Ubicado en el encantador barrio de la Barceloneta, este piso de 65 m² en la tercera planta exterior con ascensor, ofrece una experiencia de vida única en una de las zonas más codiciadas de Barcelona. Con un precio de 369.000 €, este inmueble representa una excelente oportunidad tanto para vivienda propia como para inversión.",
+   "Características Destacadas:",
+   "Espacio y Distribución: El piso cuenta con 3 habitaciones, distribuidas inteligentemente para maximizar el espacio y la luz natural. Su diseño actual es altamente funcional, pero también ofrece flexibilidad para realizar modificaciones y personalizarlo a su gusto.  ",
+   "Luminosidad y Vistas: Siendo un piso exterior en una planta alta, disfruta de una iluminación excepcional durante todo el día, lo que contribuye a una atmósfera cálida y acogedora.  ",
+   "Ubicación Privilegiada: Situado en la calle Miquel Pedrola i Alegre, anteriormente conocida como Almirall Churruca, este piso se encuentra en el corazón de la Barceloneta. Está a pocos pasos del mercado, la playa, numerosos comercios, y una variedad de opciones de transporte público.  ",
+   "Facilidades del Edificio: La finca dispone de ascensor, lo que añade comodidad y accesibilidad al inmueble.  ",
+   "Entorno y Servicios Locales:",
+   "La Barceloneta es famosa por su mezcla única de tradición y modernidad, sus pintorescas calles y su vibrante vida social y cultural. En sus alrededores, encontrará una amplia gama de servicios, incluyendo tiendas, restaurantes, bares, y espacios de ocio. Además, su proximidad a la playa lo convierte en un lugar ideal para disfrutar del Mediterráneo.",
+   "Opciones de Financiación:",
+   "Contamos con opciones de financiación para facilitar la compra de este inmueble. Estudiaremos su caso para ofrecerle la mejor hipoteca posible.",
+   "Preguntas Frecuentes:",
+   "¿Es posible realizar reformas en el piso?",
+   "Sí, el piso permite modificaciones para adaptarlo a su gusto personal.  ",
+   "¿Qué tipo de servicios puedo encontrar en el barrio?",
+   "La Barceloneta cuenta con una amplia gama de servicios, incluyendo mercados, comercios, restaurantes, bares, y excelentes conexiones de transporte público.  ",
+   "¿Es una buena opción para inversión?",
+   "Definitivamente, dada su ubicación en un barrio cotizado y turístico como la Barceloneta, este piso es una excelente inversión, tanto para alquiler a largo como a corto plazo.  ",
+   "Este piso no solo es un hogar, sino una puerta a la vida en uno de los barrios más emblemáticos y dinámicos de Barcelona. ¡No pierda la oportunidad de hacerlo suyo!"
+  ],
+  "destacados": [
+   [
+    "cama",
+    "3 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "1 baño",
+    ""
+   ],
+   [
+    "m2",
+    "65 m²",
+    "Construidos"
+   ],
+   [
+    "planta",
+    "Ascensor",
+    ""
+   ],
+   [
+    "sol",
+    "Exterior",
+    ""
+   ],
+   [
+    "sol",
+    "Luminoso",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "sol",
+    "Playa",
+    "En la zona"
+   ],
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 18
+ },
+ {
+  "id": "393416",
+  "slug": "piso-calle-de-les-mimoses-393416",
+  "ref": "MIMOSES21//26",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 180000,
+  "m2_construidos": 60,
+  "m2_utiles": 58,
+  "parcela": null,
+  "habitaciones": 3,
+  "banos": 1,
+  "planta": "",
+  "estado": "Muy bueno",
+  "ciudad": "L'Hospitalet de Llobregat",
+  "barrio": "Florida",
+  "calle": "Calle de les Mimoses",
+  "zona": "Florida · L'Hospitalet de Llobregat",
+  "mapa_q": "Calle de les Mimoses, L'Hospitalet de Llobregat",
+  "titulo": "Piso en Calle de les Mimoses",
+  "h1": [
+   "Piso",
+   "en Florida"
+  ],
+  "entradilla": "Se vende piso en buen estado, situado en una tercera planta exterior. La vivienda cuenta con 60 m² construidos y una distribución práctica que aprovecha bien cada espacio.",
+  "parrafos": [
+   "Se vende piso en buen estado, situado en una tercera planta exterior. La vivienda cuenta con 60 m² construidos y una distribución práctica que aprovecha bien cada espacio.",
+   "Dispone de tres habitaciones amplias y exteriores, ideales tanto para familias como para quienes necesitan una habitación extra para despacho, zona de estudio o invitados. El salón tiene salida a un balcón exterior, que aporta luz natural y un espacio agradable para ventilar o disfrutar del exterior.",
+   "La vivienda cuenta con un baño, armarios empotrados y se encuentra en buen estado de conservación, lista para adaptarse a las necesidades del nuevo propietario.",
+   "Distribución y estado",
+   "El piso ofrece una distribución cómoda y funcional:",
+   "3 habitaciones exteriores",
+   "1 baño",
+   "Balcón exterior",
+   "Armarios empotrados",
+   "Tercera planta exterior",
+   "Finca sin ascensor",
+   "Actualmente la vivienda se encuentra alquilada. Los inquilinos están en búsqueda activa de una nueva vivienda de alquiler y, en cuanto encuentren una alternativa adecuada, dejarán el inmueble. Una opción interesante para compradores que puedan planificar la compra con cierta flexibilidad.",
+   "Ubicación y entorno",
+   "La vivienda se encuentra en una zona bien comunicada, con transporte público cercano, lo que facilita los desplazamientos diarios. En el entorno hay servicios de proximidad, comercios, zonas de paso y opciones para el día a día.",
+   "Además, existe opción de parking en la zona, una ventaja añadida para quienes necesitan plaza de aparcamiento cerca de casa.",
+   "Opciones de financiamiento",
+   "Disponemos de opciones de financiamiento a medida para ayudarte a estudiar la compra de esta vivienda. Nuestro equipo puede orientarte según tu perfil, aportación inicial y necesidades, buscando una solución hipotecaria adaptada a tu situación.",
+   "Preguntas frecuentes",
+   "¿El piso tiene ascensor?",
+   "No, la vivienda se encuentra en una tercera planta exterior en una finca sin ascensor.",
+   "¿La vivienda se entrega libre de inquilinos?",
+   "Actualmente está alquilada. Los inquilinos están buscando activamente otra vivienda de alquiler y tienen previsto marcharse cuando encuentren una opción adecuada.",
+   "¿Hay posibilidad de aparcamiento cerca?",
+   "Sí, existe opción de parking en la zona, ideal para quienes necesitan una plaza próxima a la vivienda."
+  ],
+  "destacados": [
+   [
+    "cama",
+    "3 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "1 baño",
+    ""
+   ],
+   [
+    "m2",
+    "60 m²",
+    "Construidos"
+   ],
+   [
+    "balcon",
+    "Balcón",
+    ""
+   ],
+   [
+    "sol",
+    "Exterior",
+    ""
+   ],
+   [
+    "sol",
+    "Luminoso",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ],
+   [
+    "ciudad",
+    "Bien comunicado",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 8
+ },
+ {
+  "id": "393267",
+  "slug": "edificio-calle-santiago-apostol-393267",
+  "ref": "SANTIAGOAPòSTOL//26",
+  "tipo": "Edificio",
+  "residencial": false,
+  "precio": 560000,
+  "m2_construidos": 228,
+  "m2_utiles": null,
+  "parcela": null,
+  "habitaciones": 0,
+  "banos": 0,
+  "planta": "",
+  "estado": "Excelente",
+  "ciudad": "L'Hospitalet de Llobregat",
+  "barrio": "Torrassa",
+  "calle": "Calle Santiago Apòstol",
+  "zona": "Torrassa · L'Hospitalet de Llobregat",
+  "mapa_q": "Calle Santiago Apòstol, L'Hospitalet de Llobregat",
+  "titulo": "Edificio residencial en venta en Calle Santiago Apóstol, L’Hospitalet de Llobrega",
+  "h1": [
+   "Edificio",
+   "en Torrassa"
+  ],
+  "entradilla": "Se trata de una finca urbana con una superficie construida aproximada de 228 m² según Catastro.",
+  "parrafos": [
+   "Se trata de una finca urbana con una superficie construida aproximada de 228 m² según Catastro.",
+   "El inmueble está compuesto por cuatro viviendas independientes: planta baja, primer piso, segundo piso y tercer piso tipo dúplex. Todas las unidades se encuentran actualmente alquiladas como vivienda, por lo que es una opción especialmente interesante para compradores que buscan un activo patrimonial con rentas activas desde el primer día.",
+   "La finca, construida en 1933, conserva la estructura tradicional de edificio entre medianeras, con fachada a calle, balcones en las plantas superiores y cubierta revisada con placas tipo teja.",
+   "Distribución y arrendamientos",
+   "Todas las unidades tienen uso de vivienda y se encuentran alquiladas actualmente.",
+   "Según la información facilitada, los contratos de alquiler tienen pactada una renovación por un año adicional, lo que permite al comprador conocer con mayor claridad la situación arrendaticia(disponemos de toda la información).",
+   "Características principales",
+   "Edificio completo en L’Hospitalet de Llobregat.",
+   "228 m² construidos aproximadamente según Catastro.",
+   "Cuatro viviendas:",
+   "Planta baja: vivienda de 2 habitaciones.",
+   "Primer piso: vivienda de 2 habitaciones.",
+   "Segundo piso: vivienda de 3 habitaciones.",
+   "Tercer piso: dúplex de 1 habitación.",
+   "Renta mensual total actual de 2.459 €.",
+   "Fachada a calle con balcones.",
+   "Cubierta revisada con placas tipo teja.",
+   "Finca construida en 1933.",
+   "Estado y documentación",
+   "El edificio presenta una imagen exterior correcta y mantiene elementos propios de una finca residencial tradicional. La planta baja muestra una intervención reciente en fachada y puerta de acceso, mientras que las plantas superiores conservan balcones a calle y carpinterías visibles.",
+   "En la zona de cubierta se observan actuaciones de mantenimiento o renovación, con placas tipo teja, canalones y elementos de evacuación de aguas.",
+   "Ubicación",
+   "La finca se encuentra en la Calle Santiago Apóstol, en L’Hospitalet de Llobregat, dentro de un entorno urbano consolidado y con actividad residencial durante todo el año.",
+   "La zona cuenta con comercios de proximidad, servicios básicos, colegios, centros sanitarios y transporte público en el entorno. Su conexión con Barcelona y el resto del área metropolitana refuerza el interés de este edificio como activo residencial.",
+   "L’Hospitalet de Llobregat es una de las ciudades más dinámicas del área metropolitana de Barcelona, con una demanda constante de vivienda y un tejido urbano consolidado.",
+   "Para más información, documentación adicional o concertar una visita, contacta con nosotros.",
+   "Los honorarios de agencia van aparte y corresponden al 4% del precio de compraventa."
+  ],
+  "destacados": [
+   [
+    "m2",
+    "228 m²",
+    "Construidos"
+   ],
+   [
+    "balcon",
+    "Balcón",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ],
+   [
+    "ok",
+    "Colegios",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 6
+ },
+ {
+  "id": "392677",
+  "slug": "piso-avenida-tarragona-392677",
+  "ref": "CUNIT//25",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 239000,
+  "m2_construidos": 70,
+  "m2_utiles": 65,
+  "parcela": null,
+  "habitaciones": 3,
+  "banos": 2,
+  "planta": "",
+  "estado": "Muy bueno",
+  "ciudad": "Cunit",
+  "barrio": "Can Toni",
+  "calle": "Avenida Tarragona",
+  "zona": "Can Toni · Cunit",
+  "mapa_q": "Avenida Tarragona, Cunit",
+  "titulo": "Piso en Avenida Tarragona",
+  "h1": [
+   "Piso",
+   "en Can Toni"
+  ],
+  "entradilla": "A solo 5 minutos caminando de la playa, este piso en Cunit ofrece la combinación perfecta entre comodidad, ubicación y funcionalidad.",
+  "parrafos": [
+   "A solo 5 minutos caminando de la playa, este piso en Cunit ofrece la combinación perfecta entre comodidad, ubicación y funcionalidad. Ideal como residencia habitual o segunda vivienda junto al mar.",
+   "Características principales:",
+   "Ubicación: Cunit, a solo 5 minutos a pie de la playa",
+   "Superficie: 70 m² construidos",
+   "Planta: Primera planta",
+   "Habitaciones: 3 dormitorios",
+   "Baños: 2 baños completos",
+   "Extras:",
+   "Balcón",
+   "Galería anexa a la cocina",
+   "Aire acondicionado",
+   "Plaza de parking incluida en el precio",
+   "Sobre la zona",
+   "Vivir en Cunit es disfrutar de la tranquilidad costera sin renunciar a los servicios. Esta propiedad se encuentra en una zona residencial bien conectada, ideal para quienes buscan una segunda residencia cerca del mar o una vivienda habitual para todo el año. A unos pasos tienes la playa, comercios locales, supermercados, restaurantes y acceso rápido a transporte público y vías principales.",
+   "Financiación a medida",
+   "Si necesitas financiación, te ayudamos a conseguir las mejores condiciones del mercado, adaptadas a tu situación personal. Contamos con asesores que pueden acompañarte durante todo el proceso, desde la primera visita hasta la firma.",
+   "Preguntas frecuentes",
+   "1. ¿Tiene ascensor el edificio?",
+   "No, al tratarse de una primera planta, no es estrictamente necesario.",
+   "2. ¿La plaza de parking es en el mismo edificio?",
+   "Sí, la plaza de parking está en el mismo edificio y incluida en el precio de venta.",
+   "3. ¿Qué tipo de calefacción tiene el piso?",
+   "El piso cuenta con aire acondicionado con bomba de calor, lo que permite climatización tanto en verano como en invierno."
+  ],
+  "destacados": [
+   [
+    "cama",
+    "3 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "2 baños",
+    ""
+   ],
+   [
+    "m2",
+    "70 m²",
+    "Construidos"
+   ],
+   [
+    "balcon",
+    "Balcón",
+    ""
+   ],
+   [
+    "finca",
+    "Parking",
+    ""
+   ],
+   [
+    "sol",
+    "Calefacción",
+    ""
+   ],
+   [
+    "sol",
+    "Aire acondicionado",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "sol",
+    "Playa",
+    "En la zona"
+   ],
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 21
+ },
+ {
+  "id": "392624",
+  "slug": "inmueble-calle-montesa-392624",
+  "ref": "MONTESA/25",
+  "tipo": "Inmueble",
+  "residencial": false,
+  "precio": 310000,
+  "m2_construidos": 211,
+  "m2_utiles": 197,
+  "parcela": null,
+  "habitaciones": 0,
+  "banos": 0,
+  "planta": "",
+  "estado": "Muy bueno",
+  "ciudad": "Esplugues de Llobregat",
+  "barrio": "Montesa",
+  "calle": "Calle Montesa",
+  "zona": "Montesa · Esplugues de Llobregat",
+  "mapa_q": "Calle Montesa, Esplugues de Llobregat",
+  "titulo": "Local en Venta en Esplugues de Llobregat - Oportunidad Única",
+  "h1": [
+   "Inmueble",
+   "en Montesa"
+  ],
+  "entradilla": "Descubre este espectacular local en planta baja, ubicado en la Av. de l'Electricitat, en el corazón de Esplugues de Llobregat, Barcelona.",
+  "parrafos": [
+   "Descubre este espectacular local en planta baja, ubicado en la Av. de l'Electricitat, en el corazón de Esplugues de Llobregat, Barcelona. Formando parte de un nuevo desarrollo de 70 viviendas de Protección Oficial (VPO), este espacio garantiza un flujo constante de residentes, lo que lo convierte en una inversión ideal para cualquier tipo de negocio. Con una superficie construida de 211 m² y 197 m² útiles, este local ofrece un sinfín de posibilidades.",
+   "La fachada principal del local asegura una excelente visibilidad en una vía relevante, atrayendo la atención de peatones y conductores por igual. Además, cuenta con salida de humos, lo que lo hace perfecto para actividades de restauración. Los acabados modernos y de alta calidad están listos para personalizar, permitiendo que cada emprendedor adapte el espacio a su visión.",
+   "La carpintería exterior de aluminio color antracita y el cerramiento con puerta de dos hojas batientes y cristales fijos aportan un toque contemporáneo y elegante. No pierdas la oportunidad de establecer o expandir tu negocio en esta zona en crecimiento. ¡Contáctanos para más información y ven a visitar este local que puede ser el inicio de tu próximo gran proyecto!"
+  ],
+  "destacados": [
+   [
+    "m2",
+    "211 m²",
+    "Construidos"
+   ],
+   [
+    "cocina",
+    "Salida de humos",
+    ""
+   ]
+  ],
+  "zona_puntos": [],
+  "num_fotos": 3
+ },
+ {
+  "id": "392620",
+  "slug": "piso-avenida-gran-via-de-les-corts-catalanes-392620",
+  "ref": "3625288/25",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 495000,
+  "m2_construidos": 105,
+  "m2_utiles": 100,
+  "parcela": null,
+  "habitaciones": 4,
+  "banos": 2,
+  "planta": "",
+  "estado": "Muy bueno",
+  "ciudad": "Barcelona",
+  "barrio": "Dreta Eixample",
+  "calle": "Avenida Gran Via de les Corts Catalanes",
+  "zona": "Dreta Eixample · Barcelona",
+  "mapa_q": "Avenida Gran Via de les Corts Catalanes, Barcelona",
+  "titulo": "Piso en Avenida Gran Via de les Corts Catalanes",
+  "h1": [
+   "Piso",
+   "en Dreta Eixample"
+  ],
+  "entradilla": "¡Descubre tu nuevo hogar en el corazón de Barcelona!",
+  "parrafos": [
+   "¡Descubre tu nuevo hogar en el corazón de Barcelona! Este espectacular piso exterior, ubicado en la cuarta planta de un edificio representativo en la Gran Via de les Corts Catalanes, ofrece 92 m² útiles que se distribuyen en 4 habitaciones y 2 baños completos. Cada rincón de esta vivienda está diseñado para maximizar la luz natural, creando un ambiente acogedor y luminoso. El amplio salón cuenta con salida a un balcón donde podrás disfrutar de vistas parciales a la emblemática Sagrada Familia.",
+   "La cocina independiente es funcional y práctica, con suficiente espacio de almacenaje para satisfacer todas tus necesidades culinarias. Las habitaciones son versátiles, perfectas para crear dormitorios acogedores o zonas de trabajo. Además, el piso cuenta con climatización por aire acondicionado centralizado, garantizando confort durante todo el año.",
+   "Este inmueble se encuentra en excelente estado de conservación, listo para entrar a vivir. La finca incluye una plaza de aparcamiento, lo que añade un gran valor a esta propiedad en una ubicación tan céntrica. El edificio dispone de dos ascensores y servicio de portería, brindando comodidad y seguridad a sus residentes.",
+   "La ubicación es inmejorable: bien conectado con transporte público, con una parada de autobús justo frente al portal. Además, tendrás a tu alcance una amplia variedad de servicios como restaurantes, supermercados, centros educativos, farmacias y gimnasios, así como espacios culturales que enriquecerán tu día a día. ¡No pierdas la oportunidad de visitar este maravilloso piso y convertirlo en tu nuevo hogar!"
+  ],
+  "destacados": [
+   [
+    "cama",
+    "4 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "2 baños",
+    ""
+   ],
+   [
+    "m2",
+    "105 m²",
+    "Construidos"
+   ],
+   [
+    "planta",
+    "Ascensor",
+    ""
+   ],
+   [
+    "balcon",
+    "Balcón",
+    ""
+   ],
+   [
+    "sol",
+    "Exterior",
+    ""
+   ],
+   [
+    "sol",
+    "Luminoso",
+    ""
+   ],
+   [
+    "finca",
+    "Parking",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ],
+   [
+    "ciudad",
+    "Bien comunicado",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 14
+ },
+ {
+  "id": "392619",
+  "slug": "piso-rambla-nova-392619",
+  "ref": "3654214/26",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 295000,
+  "m2_construidos": 128,
+  "m2_utiles": 80,
+  "parcela": null,
+  "habitaciones": 3,
+  "banos": 2,
+  "planta": "",
+  "estado": "Muy bueno",
+  "ciudad": "Calafell",
+  "barrio": "Calafell Residencial",
+  "calle": "Rambla Nova",
+  "zona": "Calafell Residencial · Calafell",
+  "mapa_q": "Rambla Nova, Calafell",
+  "titulo": "Piso en Rambla Nova",
+  "h1": [
+   "Piso",
+   "en Calafell Residencial"
+  ],
+  "entradilla": "Descubre este impecable piso en planta baja, ideal para quienes buscan una inversión segura y con rentabilidad garantizada.",
+  "parrafos": [
+   "Descubre este impecable piso en planta baja, ideal para quienes buscan una inversión segura y con rentabilidad garantizada. Con 128 m² construidos y 80 m² útiles, esta vivienda cuenta con 3 dormitorios, uno de ellos en suite, y 2 baños completos, perfectos para disfrutar de la comodidad y el espacio que necesitas. El amplio salón-comedor se llena de luz natural gracias a su orientación este-oeste, mientras que la cocina independiente está totalmente equipada para satisfacer todas tus necesidades culinarias.",
+   "La joya de este inmueble es su gran terraza de 30 m², un lugar perfecto para relajarse al aire libre o compartir momentos inolvidables con familiares y amigos. Además, incluye una plaza de aparcamiento y un trastero en la misma finca, lo que añade un valor extra a esta propiedad. La comunidad ofrece amplias zonas ajardinadas y 4 piscinas, ideales para disfrutar del clima mediterráneo.",
+   "Ubicado a solo 800 metros del mar y cerca del centro, estación de tren, CAP, colegios y mercado, este piso se encuentra en una zona tranquila y bien comunicada. La vivienda, seminueva (construida en 2002), cuenta con suelos de gres, carpintería interior de roble y carpintería exterior de aluminio con doble acristalamiento, asegurando confort y eficiencia energética.",
+   "Con un contrato de alquiler en vigor hasta el 10/10/2027 a 870 €/mes, esta propiedad representa una oportunidad única para inversores que buscan rentabilidad en una ubicación privilegiada. ¡No dejes pasar esta ocasión!"
+  ],
+  "destacados": [
+   [
+    "cama",
+    "3 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "2 baños",
+    ""
+   ],
+   [
+    "m2",
+    "128 m²",
+    "Construidos"
+   ],
+   [
+    "balcon",
+    "Terraza",
+    ""
+   ],
+   [
+    "sol",
+    "Luminoso",
+    ""
+   ],
+   [
+    "finca",
+    "Parking",
+    ""
+   ],
+   [
+    "m2",
+    "Trastero",
+    ""
+   ],
+   [
+    "arbol",
+    "Piscina",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "metro",
+    "Tren",
+    "En la zona"
+   ],
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ],
+   [
+    "ok",
+    "Colegios",
+    "En la zona"
+   ],
+   [
+    "ciudad",
+    "Bien comunicado",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 14
+ },
+ {
+  "id": "392616",
+  "slug": "inmueble-calle-de-cal-ciso-392616",
+  "ref": "CALCISó/26",
+  "tipo": "Inmueble",
+  "residencial": false,
+  "precio": 800000,
+  "m2_construidos": 805,
+  "m2_utiles": 800,
+  "parcela": null,
+  "habitaciones": 0,
+  "banos": 0,
+  "planta": "",
+  "estado": "Muy bueno",
+  "ciudad": "Barcelona",
+  "barrio": "Sants - Montjuïc",
+  "calle": "Calle de Cal Cisó",
+  "zona": "Sants - Montjuïc · Barcelona",
+  "mapa_q": "Calle de Cal Cisó, Barcelona",
+  "titulo": "Local Comercial en Venta - Oportunidad Única en Zona Fira",
+  "h1": [
+   "Inmueble",
+   "en Sants - Montjuïc"
+  ],
+  "entradilla": "¡Descubre este espectacular local de 805,30 m² construidos, ideal para emprender cualquier tipo de negocio!",
+  "parrafos": [
+   "¡Descubre este espectacular local de 805,30 m² construidos, ideal para emprender cualquier tipo de negocio! Con un diseño arquitectónico moderno y una planta diáfana, este espacio versátil se adapta a tus necesidades. La visibilidad es inmejorable, con más de 80 metros de escaparate que garantizan que tu negocio destaque en la zona. Además, su ubicación esquinera permite una entrada de luz natural que crea un ambiente acogedor y atractivo.",
+   "La salida de humos reglamentaria lo convierte en la opción perfecta para proyectos de restauración, hostelería o incluso supermercados. Con una previsión de entrega para el primer semestre de 2029, tendrás la oportunidad de establecerte en un enclave en pleno crecimiento, rodeado de un flujo constante de peatones gracias a la cercanía de la zona peatonal.",
+   "Imagina las posibilidades: desde un showroom, un gimnasio, hasta sedes corporativas u oficinas open-space. Este local no solo es una inversión en espacio, sino también en rentabilidad, ya que la revalorización de la zona asegura un futuro prometedor. ¡No dejes pasar esta oportunidad! El precio de venta es de 800.000 €. ¡Contáctanos y da el primer paso hacia el éxito empresarial!"
+  ],
+  "destacados": [
+   [
+    "m2",
+    "805 m²",
+    "Construidos"
+   ],
+   [
+    "sol",
+    "Luminoso",
+    ""
+   ],
+   [
+    "cocina",
+    "Salida de humos",
+    ""
+   ],
+   [
+    "tienda",
+    "Escaparate",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 3
+ },
+ {
+  "id": "392611",
+  "slug": "local-comercial-calle-del-marques-de-sentmenat-392611",
+  "ref": "VENTAMARQUèS//25",
+  "tipo": "Local comercial",
+  "residencial": false,
+  "precio": 250000,
+  "m2_construidos": 120,
+  "m2_utiles": 110,
+  "parcela": null,
+  "habitaciones": 0,
+  "banos": 1,
+  "planta": "",
+  "estado": "Muy bueno",
+  "ciudad": "Barcelona",
+  "barrio": "Les Corts",
+  "calle": "Calle del Marquès de Sentmenat",
+  "zona": "Les Corts · Barcelona",
+  "mapa_q": "Calle del Marquès de Sentmenat, Barcelona",
+  "titulo": "Local comercial en Les Corts – A pie de calle en Marquès de Sentmenat",
+  "h1": [
+   "Local comercial",
+   "en Les Corts"
+  ],
+  "entradilla": "Anteriormente funcionaba como supermercado, lo que lo convierte en una excelente oportunidad para negocios que necesiten visibilidad y flujo de clientes.",
+  "parrafos": [
+   "Alquiler: 1.250€/mes | Venta: 280.000€",
+   "Características principales:",
+   "Superficie construida: 120 m²",
+   "Superficie útil: 110 m²",
+   "Fachada: 5 metros lineales con escaparate",
+   "Distribución: 3 estancias – una zona diáfana, un almacén y un baño",
+   "Estado: Buen estado, listo para entrar",
+   "Planta: Todo en planta baja, a pie de calle",
+   "Climatización: Sistema de calefacción y aire acondicionado por conductos",
+   "Anteriormente funcionaba como supermercado, lo que lo convierte en una excelente oportunidad para negocios que necesiten visibilidad y flujo de clientes.",
+   "Ubicación: Les Corts – Barcelona",
+   "Situado en una zona residencial activa del distrito de Les Corts, en la calle Marquès de Sentmenat, el local disfruta de una ubicación estratégica con buena afluencia de paso peatonal y vecinal. Rodeado de comercios, oficinas, centros educativos y muy bien conectado mediante transporte público.",
+   "Opciones de financiación a medida",
+   "Si estás interesado en comprar, te ayudamos a explorar opciones de financiación personalizadas. Nuestro equipo de asesores puede orientarte sin coste para que encuentres la solución que mejor se adapte a tu perfil.",
+   "Condiciones del alquiler",
+   "Renta mensual: 1250 €",
+   "Fianza: 2 meses",
+   "Disponible para larga duración."
+  ],
+  "destacados": [
+   [
+    "bano",
+    "1 baño",
+    ""
+   ],
+   [
+    "m2",
+    "120 m²",
+    "Construidos"
+   ],
+   [
+    "sol",
+    "Calefacción",
+    ""
+   ],
+   [
+    "sol",
+    "Aire acondicionado",
+    ""
+   ],
+   [
+    "tienda",
+    "Escaparate",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 5
+ },
+ {
+  "id": "392530",
+  "slug": "local-comercial-calle-d-andorra-392530",
+  "ref": "ANDORRA5//23",
+  "tipo": "Local comercial",
+  "residencial": false,
+  "precio": 205000,
+  "m2_construidos": 388,
+  "m2_utiles": 355,
+  "parcela": null,
+  "habitaciones": 0,
+  "banos": 1,
+  "planta": "",
+  "estado": "Muy bueno",
+  "ciudad": "L'Hospitalet de Llobregat",
+  "barrio": "Can Serra",
+  "calle": "Calle d'Andorra",
+  "zona": "Can Serra · L'Hospitalet de Llobregat",
+  "mapa_q": "Calle d'Andorra, L'Hospitalet de Llobregat",
+  "titulo": "Local comercial en Calle d'Andorra",
+  "h1": [
+   "Local comercial",
+   "en Can Serra"
+  ],
+  "entradilla": "Excelente oportunidad en zona urbana: Local, nave o almacén de 388 metros cuadrados, ideal para la creación de un amplio loft o su distribución en varios lofts para venta o alquiler.",
+  "parrafos": [
+   "Excelente oportunidad en zona urbana: Local, nave o almacén de 388 metros cuadrados, ideal para la creación de un amplio loft o su distribución en varios lofts para venta o alquiler. También ofrece espacios para trasteros o guardamuebles.",
+   "Con una distribución de 280 metros cuadrados a nivel de calle y 70 metros cuadrados en sótano, este espacio cuenta con techos de 4.5 metros de altura y un tragaluz que ilumina el terrado (anteriormente accesible por escaleras). La fachada, con 5 metros de ancho y una puerta grande de hierro, alberga un aseo, contador de agua, luz con fuerza y un vado permanente.",
+   "Históricamente utilizado para diversas actividades como ganadería, taller y fabricación de mármol, almacén de construcción, así como taller y almacén de teatro, este versátil espacio ofrece una ubicación privilegiada en el centro urbano. Excelentemente comunicado con las líneas de metro 5 y 1, salida cercana a la autopista 13 y acceso a transporte en autobús. Además, se encuentra rodeado de una vibrante zona comercial, el centro comercial Finestrelles, colegios, entidades bancarias, cafeterías, supermercados, gimnasio y la cercana feria de congresos en Hospitalet.",
+   "Las posibilidades son infinitas dada su amplitud y versatilidad. Actualmente, se encuentra alquilado, generando una renta.",
+   "Además, ofrecemos servicios de financiación para facilitar la adquisición."
+  ],
+  "destacados": [
+   [
+    "bano",
+    "1 baño",
+    ""
+   ],
+   [
+    "m2",
+    "388 m²",
+    "Construidos"
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "metro",
+    "Metro",
+    "En la zona"
+   ],
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ],
+   [
+    "ok",
+    "Colegios",
+    "En la zona"
+   ],
+   [
+    "ciudad",
+    "Bien comunicado",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 8
+ },
+ {
+  "id": "392445",
+  "slug": "masia-calle-de-can-rovira-392445",
+  "ref": "CANROVIRA//26",
+  "tipo": "Masía",
+  "residencial": true,
+  "precio": 1500000,
+  "m2_construidos": 190,
+  "m2_utiles": 185,
+  "parcela": 10000,
+  "habitaciones": 6,
+  "banos": 3,
+  "planta": "",
+  "estado": "Excelente",
+  "ciudad": "Dosrius",
+  "barrio": "",
+  "calle": "Calle de Can Rovira",
+  "zona": "Dosrius",
+  "mapa_q": "Calle de Can Rovira, Dosrius",
+  "titulo": "Masía histórica reformada con 1 hectárea de terreno en Canyamars (Maresme)",
+  "h1": [
+   "Masía",
+   "en Dosrius"
+  ],
+  "entradilla": "Esta masía combina el carácter de la arquitectura tradicional catalana con las comodidades actuales.",
+  "parrafos": [
+   "Características principales",
+   "Masía aislada del siglo XVIII completamente reformada",
+   "Superficie de terreno: aproximadamente 1 hectárea",
+   "Vivienda principal distribuida en planta baja + 1 piso",
+   "Casa de invitados independiente",
+   "Gran piscina",
+   "Posibilidad urbanística: construcción de hasta 6 viviendas adicionales",
+   "Elementos originales restaurados: piedra vista, vigas de madera, techos altos",
+   "Amplios espacios interiores con mucha luz natural",
+   "Entorno natural con privacidad total",
+   "Acceso fácil",
+   "Descripción de la propiedad",
+   "Esta masía combina el carácter de la arquitectura tradicional catalana con las comodidades actuales. Construida sobre la roca natural del terreno, conserva su esencia original con muros de piedra, dinteles de madera y detalles históricos cuidadosamente rehabilitados.",
+   "El interior destaca por sus techos con vigas vistas, suelos de barro cocido y estancias amplias que permiten múltiples configuraciones. La zona de salón ofrece vistas abiertas al paisaje, creando un espacio especialmente acogedor. Los dormitorios mantienen el estilo rústico con gran amplitud.",
+   "En el exterior, la finca ofrece un entorno natural consolidado con vegetación madura, zonas de descanso y un antiguo safareig de piedra que aporta valor patrimonial. La piscina de grandes dimensiones y la casa de invitados completan un conjunto ideal tanto para uso privado como para proyecto turístico o residencial.",
+   "Además, la posibilidad de desarrollar hasta 6 viviendas convierte esta propiedad en una oportunidad singular de inversión.",
+   "Entorno y barrio",
+   "Ubicada en la Urbanización de Can Canyamars, al norte del núcleo antiguo de Canyamars, esta finca se encuentra en una zona tranquila rodeada de naturaleza, en la comarca del Maresme.",
+   "A 256 metros de altitud, disfruta de vistas despejadas a la montaña y un entorno privilegiado ideal para quienes buscan desconexión sin renunciar a la proximidad con la costa y Barcelona. La zona combina historia, paisajes naturales y buena accesibilidad.",
+   "Opciones de financiación",
+   "Ofrecemos asesoramiento financiero personalizado para adaptar la compra a tus necesidades. Existen opciones de financiación tanto para adquisición como para desarrollo del potencial urbanístico de la finca.",
+   "Preguntas frecuentes",
+   "¿La masía está lista para entrar a vivir?",
+   "Sí, ha sido reformada en varias fases, incluyendo actuaciones recientes, y se encuentra en buen estado de conservación.",
+   "¿Es viable desarrollar nuevas viviendas en la finca?",
+   "Sí, existe la posibilidad de construir hasta 6 casas adicionales, sujeta a normativa urbanística vigente.",
+   "¿Qué tipo de uso permite la propiedad?",
+   "Actualmente es residencial, pero por sus características también es ideal para proyectos turísticos, rurales o de inversión.",
+   "Precio: 1.900.000 €"
+  ],
+  "destacados": [
+   [
+    "cama",
+    "6 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "3 baños",
+    ""
+   ],
+   [
+    "m2",
+    "190 m²",
+    "Construidos"
+   ],
+   [
+    "arbol",
+    "10.000 m²",
+    "Parcela"
+   ],
+   [
+    "sol",
+    "Luminoso",
+    ""
+   ],
+   [
+    "ok",
+    "Reformado",
+    ""
+   ],
+   [
+    "arbol",
+    "Piscina",
+    ""
+   ]
+  ],
+  "zona_puntos": [],
+  "num_fotos": 14
+ },
+ {
+  "id": "392393",
+  "slug": "piso-calle-jardi-392393",
+  "ref": "JARDI73/26",
+  "tipo": "Piso",
+  "residencial": true,
+  "precio": 140000,
+  "m2_construidos": 63,
+  "m2_utiles": 60,
+  "parcela": null,
+  "habitaciones": 3,
+  "banos": 1,
+  "planta": "",
+  "estado": "Muy bueno",
+  "ciudad": "L'Hospitalet de Llobregat",
+  "barrio": "Florida",
+  "calle": "Calle Jardí",
+  "zona": "Florida · L'Hospitalet de Llobregat",
+  "mapa_q": "Calle Jardí, L'Hospitalet de Llobregat",
+  "titulo": "Piso con inquilino en L’Hospitalet – ideal inversión",
+  "h1": [
+   "Piso",
+   "en Florida"
+  ],
+  "entradilla": "Se ofrece piso de 60 m² útiles con una distribución funcional que aprovecha bien cada espacio.",
+  "parrafos": [
+   "Características principales",
+   "Superficie útil: 60 m²",
+   "3 habitaciones",
+   "1 baño",
+   "Vivienda exterior",
+   "Ubicación en calle tranquila con entorno ajardinado",
+   "Actualmente alquilado (con necesidad de formalizar nuevo contrato de 5 años)",
+   "Descripción",
+   "Se ofrece piso de 60 m² útiles con una distribución funcional que aprovecha bien cada espacio. Dispone de tres habitaciones, lo que permite diferentes configuraciones según necesidades, y un baño completo. Al ser exterior, cuenta con buena entrada de luz natural, generando un ambiente más agradable en el día a día.",
+   "La vivienda se encuentra actualmente alquilada, por lo que representa una oportunidad interesante para quienes buscan una inversión con continuidad. Será necesario formalizar un nuevo contrato de arrendamiento por un periodo de 5 años.",
+   "Ubicación y entorno",
+   "Situado en L’Hospitalet, en una calle con presencia de zonas ajardinadas, lo que aporta un entorno más tranquilo dentro de una zona urbana consolidada. Cuenta con servicios cercanos, comercios y buena conexión con transporte público.",
+   "Opciones de uso",
+   "Inversión con inquilino",
+   "Activo en zona con alta demanda residencial",
+   "Preguntas frecuentes",
+   "¿Se puede visitar la vivienda?",
+   "Dependerá de las condiciones del inquilino actual, por lo que se coordinará previamente.",
+   "¿Qué condiciones tiene el alquiler actual?",
+   "Será necesario establecer un nuevo contrato de arrendamiento de 5 años.",
+   "¿Es una vivienda luminosa?",
+   "Sí, al ser exterior dispone de buena entrada de luz natural."
+  ],
+  "destacados": [
+   [
+    "cama",
+    "3 habitaciones",
+    ""
+   ],
+   [
+    "bano",
+    "1 baño",
+    ""
+   ],
+   [
+    "m2",
+    "63 m²",
+    "Construidos"
+   ],
+   [
+    "sol",
+    "Exterior",
+    ""
+   ],
+   [
+    "sol",
+    "Luminoso",
+    ""
+   ]
+  ],
+  "zona_puntos": [
+   [
+    "tienda",
+    "Comercios",
+    "En la zona"
+   ]
+  ],
+  "num_fotos": 7
+ }
 ]

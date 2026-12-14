@@ -81,10 +81,10 @@
 
   function bind(ids, fn) { ids.forEach(function (id) { var e = $(id); if (e) { e.addEventListener('input', fn); e.addEventListener('change', fn); } }); }
   if ($('h_precio')) {
-    $('h_precio').value = D.precio; $('v_precio').value = D.precio;
+    $('h_precio').value = D.precio; if ($('v_precio')) $('v_precio').value = D.precio;
     bind(['h_precio', 'h_pct', 'h_anos', 'h_tin', 'h_otros', 'h_red'], hipoteca);
     bind(['v_venta', 'v_hip', 'v_hon', 'v_plus', 'v_otros', 'v_precio', 'v_ahorro', 'v_anos', 'v_tin', 'v_gcompra', 'v_red'], vendo);
-    hipoteca(); vendo();
+    hipoteca(); if ($('v_precio')) vendo();
   }
 
   /* ---------- Galería ---------- */

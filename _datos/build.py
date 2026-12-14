@@ -45,12 +45,12 @@ def ic(name):
 IG = "https://www.instagram.com/estrada_y_asociados/"
 TT = "https://www.tiktok.com/@estradayasociados.lh"
 GR = "https://maps.app.goo.gl/k3EfRisRkU1LQq2XA"
-# Reseñas reales de Google, tal como las muestra estradayasociados.com
-RESENAS_NOTA, RESENAS_N = "4,8", 365
+# Reseñas reales de Google (extractos literales, leídos del perfil el 14-12-2026)
+RESENAS_NOTA, RESENAS_N = "4,8", 392
 RESENAS = [
-    ("Esther Buira Pardo", "Mi experiencia con Estrada y Asociados ha sido inmejorable."),
-    ("Jose Manuel Sanchez", "La experiencia de vender mi piso con esta inmobiliaria ha sido inmejorable de principio a fin."),
-    ("Anas Razaq", "Son los mejores."),
+    ("Eric Cavalcanti", "Compra de piso", "Nos ayudaron muchísimo durante todo el proceso de compra del piso y siempre estuvieron disponibles para resolver cualquier duda."),
+    ("ALS Caminos", "Venta del piso familiar", "El trato ha sido excelente, con muchísima paciencia y entendiendo la dificultad para la familia, siempre hablándonos con total transparencia."),
+    ("Rosa Mari Lorenz Feliz", "Trato personal", "Roberto Estrada es una persona cercana, profesional, comprometida y, sobre todo, de esas personas que te transmiten tranquilidad y confianza desde el primer momento."),
 ]
 SVG_IG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>'
 SVG_TT = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 3c.3 2.200 1.600 3.700 3.800 3.900v3.100c-1.400.1-2.700-.3-3.800-1v6.300c0 3.400-2.600 5.700-5.700 5.700S5 18.600 5 15.500c0-3.300 2.800-5.900 6.300-5.500v3.200c-1.500-.3-3.100.6-3.100 2.300 0 1.400 1.100 2.400 2.500 2.400 1.500 0 2.600-1 2.600-2.800V3h3.200z"/></svg>'
@@ -64,7 +64,7 @@ def redes(cls="redes"):
 
 
 def resenas():
-    cards = "".join(f'<figure class="rv"><div class="st" aria-label="5 de 5 estrellas">★★★★★</div><blockquote>«{e(t)}»</blockquote><figcaption>{e(n)} · Google</figcaption></figure>' for n, t in RESENAS)
+    cards = "".join(f'<figure class="rv"><div class="rvh"><span class="st" aria-label="5 de 5 estrellas">★★★★★</span><em>{e(k)}</em></div><blockquote>«{e(t)}»</blockquote><figcaption>{e(n)} · Google</figcaption></figure>' for n, k, t in RESENAS)
     return f"""<section id="resenas"><h2>Lo que <span class="box">opinan</span></h2>
 <a class="score" href="{GR}" target="_blank" rel="noopener"><b>{RESENAS_NOTA}</b><span><i class="st">★★★★★</i>{RESENAS_N} reseñas en Google</span></a>
 <div class="rvs">{cards}</div>

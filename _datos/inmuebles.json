@@ -3,7 +3,10 @@
     "slug": "ref-628287784",
     "ref": "628287784/26",
     "titulo": "Piso de 4 habitaciones en Avenida Ponent",
-    "titulo_h1": ["Piso familiar", "junto al metro"],
+    "titulo_h1": [
+      "Piso familiar",
+      "junto al metro"
+    ],
     "zona": "La Florida · L'Hospitalet de Llobregat",
     "direccion": "Avenida Ponent, 08905 L'Hospitalet de Llobregat (Barcelona)",
     "mapa_q": "Avinguda Ponent 1, 08905 L'Hospitalet de Llobregat",
@@ -16,28 +19,75 @@
     "planta": "2ª",
     "estado": "Buen estado",
     "num_fotos": 24,
-    "entradilla": "Cuatro habitaciones, dos baños y un salón-comedor luminoso con salida a balcón, en una finca señorial de obra vista a pocos pasos del metro.",
+    "entradilla": "Cuatro habitaciones, dos baños y salón con balcón, en finca de obra vista a pocos pasos del metro.",
     "parrafos": [
       "La vivienda se organiza alrededor de un salón-comedor amplio, con grandes ventanales y acceso directo a un balcón exterior con vistas despejadas a la calle y al arbolado.",
       "Las cuatro habitaciones admiten distintas distribuciones: dormitorios, despacho o zona de estudio. Hay dos baños, uno completo con bañera y otro de cortesía.",
       "La cocina es independiente, está equipada, tiene espacio para desayunar y da paso a una galería con zona de lavado. El piso se vende amueblado, tal como aparece en las fotografías, y está listo para entrar a vivir o para actualizarlo a tu gusto."
     ],
-    "caracteristicas": [
-      "4 habitaciones",
-      "2 baños: uno completo y uno de cortesía",
-      "Salón-comedor con salida a balcón",
-      "Balcón exterior con vistas despejadas",
-      "Cocina independiente equipada",
-      "Galería con zona de lavado",
-      "Finca señorial de obra vista",
-      "Se vende amueblado"
-    ],
-    "zona_texto": "La Florida es un barrio residencial de L'Hospitalet con vida de calle, comercio de proximidad y conexión directa con Barcelona. La Avenida Ponent marca el límite con el barrio de Les Planes.",
     "zona_puntos": [
-      ["Metro", "Línea L1 (estación Florida) y nudo de Torrassa con L1, L9 Sud y L10 Sud."],
-      ["Barcelona a un paso", "Conexión directa en metro con Plaça Espanya y el centro de Barcelona por la L1."],
-      ["Comercio y servicios", "Mercado, supermercados, colegios y centro de salud en el propio barrio."],
-      ["Zonas verdes", "Parque de Les Planes y polideportivo municipal en el barrio vecino."]
+      [
+        "metro",
+        "Metro L1",
+        "Florida y Torrassa (L9S, L10S)"
+      ],
+      [
+        "ciudad",
+        "Barcelona",
+        "Directo a Plaça Espanya"
+      ],
+      [
+        "tienda",
+        "Todo a mano",
+        "Mercado, colegios y salud"
+      ],
+      [
+        "arbol",
+        "Zonas verdes",
+        "Parque de Les Planes"
+      ]
+    ],
+    "destacados": [
+      [
+        "cama",
+        "4 habitaciones",
+        "Dormitorios o despacho"
+      ],
+      [
+        "bano",
+        "2 baños",
+        "Completo y cortesía"
+      ],
+      [
+        "sol",
+        "Salón luminoso",
+        "Grandes ventanales"
+      ],
+      [
+        "balcon",
+        "Balcón exterior",
+        "Vistas despejadas"
+      ],
+      [
+        "cocina",
+        "Cocina independiente",
+        "Equipada, con office"
+      ],
+      [
+        "lavado",
+        "Galería",
+        "Zona de lavado"
+      ],
+      [
+        "finca",
+        "Finca señorial",
+        "Obra vista"
+      ],
+      [
+        "sofa",
+        "Amueblado",
+        "Listo para entrar"
+      ]
     ]
   }
 ]

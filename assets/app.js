@@ -41,6 +41,8 @@
     $('h_total').textContent = eur(entrada + imp + otros);
     $('h_int').textContent = eur(c * anos * 12 - prestamo);
     $('h_ing').textContent = eur(c / 0.35);
+    var tot = entrada + imp + otros || 1;
+    $('hb_e').style.width = entrada / tot * 100 + '%'; $('hb_i').style.width = imp / tot * 100 + '%'; $('hb_o').style.width = otros / tot * 100 + '%';
   }
 
   /* ---------- Vendo y compro ---------- */
@@ -62,15 +64,18 @@
     $('v_coste').textContent = eur(coste);
     $('v_itp').textContent = eur(imp);
     $('v_disp').textContent = eur(neto + ahorro);
+    var hipn = Math.max(necesita, 0), usaVenta = Math.max(Math.min(neto, coste), 0), usaAho = Math.max(Math.min(ahorro, coste - usaVenta), 0);
+    $('v_aho_r').textContent = eur(usaAho); $('v_hipn').textContent = eur(hipn);
+    var ct = coste || 1;
+    $('vb_v').style.width = usaVenta / ct * 100 + '%'; $('vb_a').style.width = usaAho / ct * 100 + '%'; $('vb_h').style.width = hipn / ct * 100 + '%';
     var big = $('v_big'), cap = $('v_cap'), ver = $('v_ver');
     if (necesita <= 0) {
-      big.textContent = eur(-necesita); cap.textContent = 'Te sobraría tras comprar, sin hipoteca';
-      ver.textContent = 'Con la venta de tu vivienda cubres la compra y los gastos sin pedir hipoteca.';
+      big.textContent = eur(-necesita); cap.textContent = 'Te sobra, sin hipoteca';
+      ver.textContent = 'Compras sin pedir hipoteca.';
     } else {
-      big.textContent = eur(c) + '/mes'; cap.textContent = 'Cuota estimada de la nueva hipoteca';
+      big.textContent = eur(c); cap.textContent = 'Nueva cuota al mes';
       var ltv = necesita / precio * 100;
-      ver.textContent = 'Necesitarías una hipoteca de ' + eur(necesita) + ' (' + ltv.toFixed(0) + ' % del precio). ' +
-        (ltv <= 80 ? 'Está dentro del 80 % que suelen financiar los bancos.' : 'Supera el 80 % habitual: convendría aportar más ahorro o revisar la operación con nuestro asesor financiero.');
+      ver.textContent = 'Hipoteca del ' + ltv.toFixed(0) + ' % del precio. ' + (ltv <= 80 ? 'Dentro de lo que financian los bancos.' : 'Supera el 80 % habitual: háblalo con nuestro asesor.');
     }
   }
 
@@ -109,7 +114,7 @@
   if (f) f.addEventListener('submit', function (e) {
     e.preventDefault();
     var body = 'Hola, me interesa el inmueble ref. ' + D.ref + ' (' + D.titulo + ', ' + eur(D.precio) + ').\n\n' +
-      'Nombre: ' + $('c_nombre').value + '\nTeléfono: ' + $('c_tel').value + '\n\n' + $('c_msg').value + '\n\n' + location.href;
+      'Nombre: ' + $('c_nombre').value + '\nTeléfono: ' + $('c_tel').value + '\n\n' + 'Me gustaría visitar esta vivienda.\n\n' + location.href;
     location.href = 'mailto:' + D.email + '?subject=' + encodeURIComponent('Solicitud de visita · ref. ' + D.ref) + '&body=' + encodeURIComponent(body);
   });
 })();

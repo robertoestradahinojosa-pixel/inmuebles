@@ -1,0 +1,43 @@
+[
+  {
+    "slug": "ref-628287784",
+    "ref": "628287784/26",
+    "titulo": "Piso de 4 habitaciones en Avenida Ponent",
+    "titulo_h1": ["Piso familiar", "junto al metro"],
+    "zona": "La Florida · L'Hospitalet de Llobregat",
+    "direccion": "Avenida Ponent, 08905 L'Hospitalet de Llobregat (Barcelona)",
+    "mapa_q": "Avinguda Ponent 1, 08905 L'Hospitalet de Llobregat",
+    "precio": 305000,
+    "tipo": "Piso",
+    "m2_construidos": 94,
+    "m2_utiles": 89,
+    "habitaciones": 4,
+    "banos": 2,
+    "planta": "2ª",
+    "estado": "Buen estado",
+    "num_fotos": 24,
+    "entradilla": "Cuatro habitaciones, dos baños y un salón-comedor luminoso con salida a balcón, en una finca señorial de obra vista a pocos pasos del metro.",
+    "parrafos": [
+      "La vivienda se organiza alrededor de un salón-comedor amplio, con grandes ventanales y acceso directo a un balcón exterior con vistas despejadas a la calle y al arbolado.",
+      "Las cuatro habitaciones admiten distintas distribuciones: dormitorios, despacho o zona de estudio. Hay dos baños, uno completo con bañera y otro de cortesía.",
+      "La cocina es independiente, está equipada, tiene espacio para desayunar y da paso a una galería con zona de lavado. El piso se vende amueblado, tal como aparece en las fotografías, y está listo para entrar a vivir o para actualizarlo a tu gusto."
+    ],
+    "caracteristicas": [
+      "4 habitaciones",
+      "2 baños: uno completo y uno de cortesía",
+      "Salón-comedor con salida a balcón",
+      "Balcón exterior con vistas despejadas",
+      "Cocina independiente equipada",
+      "Galería con zona de lavado",
+      "Finca señorial de obra vista",
+      "Se vende amueblado"
+    ],
+    "zona_texto": "La Florida es un barrio residencial de L'Hospitalet con vida de calle, comercio de proximidad y conexión directa con Barcelona. La Avenida Ponent marca el límite con el barrio de Les Planes.",
+    "zona_puntos": [
+      ["Metro", "Línea L1 (estación Florida) y nudo de Torrassa con L1, L9 Sud y L10 Sud."],
+      ["Barcelona a un paso", "Conexión directa en metro con Plaça Espanya y el centro de Barcelona por la L1."],
+      ["Comercio y servicios", "Mercado, supermercados, colegios y centro de salud en el propio barrio."],
+      ["Zonas verdes", "Parque de Les Planes y polideportivo municipal en el barrio vecino."]
+    ]
+  }
+]

@@ -193,3 +193,25 @@ section{scroll-margin-top:120px}
 .res .big{font-size:58px;white-space:nowrap}
 .cap2 b{white-space:nowrap}
 .cap2{gap:10px}
+
+/* redes y reseñas */
+.redes{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.redes a{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid rgba(217,182,90,.6);border-radius:20px;color:var(--gold2);text-decoration:none;font-size:13.5px;font-weight:700}
+.redes a:hover{background:rgba(217,182,90,.14)}
+.redes svg{width:18px;height:18px}
+.redes.dark{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--line);justify-content:center}
+.redes.dark a{color:var(--navy);border-color:#cfc8b4}
+.redes.dark a span{display:none}
+.redes.dark a{padding:10px;border-radius:50%}
+.redes.dark svg{width:22px;height:22px}
+.st{color:#e2a900;letter-spacing:2px;font-style:normal}
+.score{display:inline-flex;align-items:center;gap:14px;text-decoration:none;margin-bottom:16px}
+.score b{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:64px;line-height:.9;color:var(--navy)}
+.score span{display:flex;flex-direction:column;font-size:14.5px;color:var(--muted)}
+.score .st{font-size:22px}
+.rvs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}
+@media(max-width:760px){.rvs{grid-template-columns:1fr}}
+.rv{margin:0;background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px 16px;display:flex;flex-direction:column;gap:10px}
+.rv blockquote{margin:0;font-family:"Playfair Display",Georgia,serif;font-size:17.5px;line-height:1.4;color:var(--ink)}
+.rv figcaption{margin-top:auto;font-size:13px;color:var(--muted);font-weight:600}
+main>#resenas{padding-bottom:50px}

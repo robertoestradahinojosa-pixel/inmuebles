@@ -42,6 +42,35 @@ def ic(name):
     return '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + P.get(name, P["ok"]) + '</svg>'
 
 
+IG = "https://www.instagram.com/estrada_y_asociados/"
+TT = "https://www.tiktok.com/@estradayasociados.lh"
+GR = "https://maps.app.goo.gl/k3EfRisRkU1LQq2XA"
+# Reseñas reales de Google, tal como las muestra estradayasociados.com
+RESENAS_NOTA, RESENAS_N = "4,8", 365
+RESENAS = [
+    ("Esther Buira Pardo", "Mi experiencia con Estrada y Asociados ha sido inmejorable."),
+    ("Jose Manuel Sanchez", "La experiencia de vender mi piso con esta inmobiliaria ha sido inmejorable de principio a fin."),
+    ("Anas Razaq", "Son los mejores."),
+]
+SVG_IG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>'
+SVG_TT = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 3c.3 2.200 1.600 3.700 3.800 3.900v3.100c-1.400.1-2.700-.3-3.800-1v6.300c0 3.400-2.600 5.700-5.700 5.700S5 18.600 5 15.500c0-3.300 2.800-5.900 6.300-5.500v3.200c-1.500-.3-3.100.6-3.100 2.300 0 1.400 1.100 2.400 2.500 2.400 1.500 0 2.600-1 2.600-2.800V3h3.200z"/></svg>'
+SVG_G = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.900 6.300 6.900.8-5.100 4.700 1.400 6.800L12 17.200 5.900 20.600l1.400-6.800L2.200 9.100l6.900-.8z"/></svg>'
+
+
+def redes(cls="redes"):
+    return (f'<div class="{cls}"><a href="{IG}" target="_blank" rel="noopener" aria-label="Instagram">{SVG_IG}<span>Instagram</span></a>'
+            f'<a href="{TT}" target="_blank" rel="noopener" aria-label="TikTok">{SVG_TT}<span>TikTok</span></a>'
+            f'<a href="{GR}" target="_blank" rel="noopener" aria-label="Reseñas en Google">{SVG_G}<span>Reseñas</span></a></div>')
+
+
+def resenas():
+    cards = "".join(f'<figure class="rv"><div class="st" aria-label="5 de 5 estrellas">★★★★★</div><blockquote>«{e(t)}»</blockquote><figcaption>{e(n)} · Google</figcaption></figure>' for n, t in RESENAS)
+    return f"""<section id="resenas"><h2>Lo que <span class="box">opinan</span></h2>
+<a class="score" href="{GR}" target="_blank" rel="noopener"><b>{RESENAS_NOTA}</b><span><i class="st">★★★★★</i>{RESENAS_N} reseñas en Google</span></a>
+<div class="rvs">{cards}</div>
+<a class="btn dark" href="{GR}" target="_blank" rel="noopener">Ver todas las reseñas en Google</a></section>"""
+
+
 def head(title, desc, base, og_img=""):
     og = f'<meta property="og:image" content="{e(og_img)}">' if og_img else ""
     return f"""<!doctype html>
@@ -68,6 +97,7 @@ def footer(base=""):
 <div><p><b>Estrada y Asociados</b> · L'Hospitalet de Llobregat, desde 1996<br>
 {e(AG['dir'])}<br><a href="tel:{AG['tel_raw']}">{AG['tel']}</a> · <a href="tel:{AG['fijo_raw']}">{AG['fijo']}</a> · <a href="mailto:{AG['email']}">{AG['email']}</a><br>
 AICAT 1850 · API A10113 · <a href="{AG['web']}">estradayasociados.com</a></p>
+{redes()}
 <p class="fine">Calculadoras orientativas, sin valor contractual. El precio no incluye impuestos ni gastos de compraventa.</p></div>
 </div></footer>"""
 
@@ -86,7 +116,7 @@ def portada(items):
 <div class="hero"><div class="wrap"><div class="tagline">Estrada y Asociados · desde 1996</div>
 <h1>Inmuebles<br><span class="box">en venta</span></h1>
 <p>Fotos, zona, hipoteca y simulador en cada vivienda.</p></div></div>
-<main class="wrap"><div class="grid">{cards}</div></main>
+<main class="wrap"><div class="grid">{cards}</div>{resenas()}</main>
 {footer()}</body></html>"""
 
 
@@ -115,7 +145,7 @@ def ficha(d):
 <div class="fact">{ic('planta')}<b>{e(d['planta'])}</b><span>Planta</span></div></div>
 </div></div>
 <div class="gal">{gal}</div>
-<nav class="jump"><div class="wrap"><a href="#vivienda">Vivienda</a><a href="#zona">Zona</a><a href="#hipoteca">Hipoteca</a><a href="#simulador">Vendo y compro</a><a href="#visita">Visita</a></div></nav>
+<nav class="jump"><div class="wrap"><a href="#vivienda">Vivienda</a><a href="#zona">Zona</a><a href="#hipoteca">Hipoteca</a><a href="#simulador">Vendo y compro</a><a href="#resenas">Reseñas</a><a href="#visita">Visita</a></div></nav>
 
 <div class="wrap"><div class="cols one"><main>
 
@@ -181,6 +211,8 @@ def ficha(d):
 </div></div>
 <p class="note">Orientativo. No incluye el IRPF de la venta, que puede quedar exento si reinviertes en vivienda habitual.</p></section>
 
+{resenas()}
+
 <section class="cta"><h2>¿Cuánto vale <span class="box">tu piso</span>?</h2>
 <a class="btn gold" href="{AG['web']}">Valoración gratuita</a></section>
 
@@ -196,6 +228,7 @@ def ficha(d):
 <textarea id="c_msg" hidden>Me gustaría visitar esta vivienda.</textarea>
 <button class="btn gold full" type="submit">Quiero visitarlo</button>
 <p class="mini">Se abre tu correo con el mensaje listo para enviar.</p></form>
+{redes("redes dark")}
 </aside></div></div>
 
 {footer(base)}
